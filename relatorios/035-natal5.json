@@ -1,0 +1,57 @@
+[
+  {
+    "op": "create_product",
+    "ref": "a1 caneca-de-natal-papai-noel-minha-caneca-ja-entrou-em-clima-natalino",
+    "ok": true,
+    "product_id": 384318468,
+    "handle": "caneca-de-natal-papai-noel-minha-caneca-ja-entrou-em-clima-natalino-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "a2 caneca-de-natal-papai-noel-um-natal-de-fe-amor-e-gratidao",
+    "ok": true,
+    "product_id": 384318669,
+    "handle": "caneca-de-natal-papai-noel-um-natal-de-fe-amor-e-gratidao-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "a3 caneca-de-natal-e-tempo-de-ho-ho-ho-com-papai-noel-e-casinha",
+    "ok": true,
+    "product_id": 384318826,
+    "handle": "caneca-de-natal-e-tempo-de-ho-ho-ho-com-papai-noel-e-casinha-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "a4 caneca-de-natal-cafe-e-clima-de-natal-tempo-de-celebrar",
+    "ok": true,
+    "product_id": 384319003,
+    "handle": "caneca-de-natal-cafe-e-clima-de-natal-tempo-de-celebrar-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "a5 caneca-de-natal-papai-noel-paz-no-coracao-amor-no-lar",
+    "ok": true,
+    "product_id": 384319183,
+    "handle": "caneca-de-natal-papai-noel-paz-no-coracao-amor-no-lar-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
