@@ -1,0 +1,112 @@
+[
+  {
+    "op": "create_product",
+    "ref": "p10_24 caneca-de-natal-dourada-boas-festas-com-duas-fotos",
+    "ok": true,
+    "product_id": 384406866,
+    "handle": "caneca-de-natal-dourada-boas-festas-com-duas-fotos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_23 caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto",
+    "ok": true,
+    "product_id": 384406865,
+    "handle": "caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_28 caneca-de-natal-quebra-nozes-e-bule-com-duas-fotos",
+    "ok": true,
+    "product_id": 384406936,
+    "handle": "caneca-de-natal-quebra-nozes-e-bule-com-duas-fotos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_27 caneca-de-natal-que-seu-lar-seja-preenchido-de-amor-com-fotos",
+    "ok": true,
+    "product_id": 384406951,
+    "handle": "caneca-de-natal-que-seu-lar-seja-preenchido-de-amor-com-fotos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_26 caneca-de-natal-tres-fotos-com-biscoito-e-bule",
+    "ok": true,
+    "product_id": 384407065,
+    "handle": "caneca-de-natal-tres-fotos-com-biscoito-e-bule-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_cervo2 caneca-de-natal-rena-de-nariz-vermelho-que-a-magia-do-natal-te-abrace",
+    "ok": true,
+    "product_id": 384407117,
+    "handle": "caneca-de-natal-rena-de-nariz-vermelho-que-a-magia-do-natal-te-abrace-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_duende caneca-de-natal-duende-que-o-seu-natal-seja-rico-de-amor",
+    "ok": true,
+    "product_id": 384407184,
+    "handle": "caneca-de-natal-duende-que-o-seu-natal-seja-rico-de-amor-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_estrela caneca-de-natal-estrelinha-que-seu-natal-seja-iluminado",
+    "ok": true,
+    "product_id": 384407240,
+    "handle": "caneca-de-natal-estrelinha-que-seu-natal-seja-iluminado-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_mamae caneca-de-natal-mamae-noel-o-melhor-presente-e-o-amor",
+    "ok": true,
+    "product_id": 384407304,
+    "handle": "caneca-de-natal-mamae-noel-o-melhor-presente-e-o-amor-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_noel caneca-de-natal-papai-noel-o-natal-fica-mais-lindo-com-voce",
+    "ok": true,
+    "product_id": 384407370,
+    "handle": "caneca-de-natal-papai-noel-o-natal-fica-mais-lindo-com-voce-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
