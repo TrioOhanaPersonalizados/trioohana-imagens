@@ -1,0 +1,68 @@
+[
+  {
+    "op": "create_product",
+    "ref": "cap_01 caneca-de-natal-capivara-natal-com-uva-passa-eu-passo",
+    "ok": true,
+    "product_id": 384443510,
+    "handle": "caneca-de-natal-capivara-natal-com-uva-passa-eu-passo-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_02 caneca-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro",
+    "ok": true,
+    "product_id": 384443511,
+    "handle": "caneca-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_03 caneca-de-natal-capivara-cade-o-arroz-sem-uva-passa",
+    "ok": true,
+    "product_id": 384443622,
+    "handle": "caneca-de-natal-capivara-cade-o-arroz-sem-uva-passa-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_04 caneca-de-natal-capivara-meu-espirito-natalino-vem-com-fome",
+    "ok": true,
+    "product_id": 384443623,
+    "handle": "caneca-de-natal-capivara-meu-espirito-natalino-vem-com-fome-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_09 caneca-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos",
+    "ok": true,
+    "product_id": 384443728,
+    "handle": "caneca-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_11 caneca-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim",
+    "ok": true,
+    "product_id": 384443729,
+    "handle": "caneca-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
