@@ -1,0 +1,134 @@
+[
+  {
+    "op": "create_product",
+    "ref": "p10_16 caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos",
+    "ok": true,
+    "product_id": 384370978,
+    "handle": "caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_17 caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa",
+    "ok": true,
+    "product_id": 384370977,
+    "handle": "caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_18 caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel",
+    "ok": true,
+    "product_id": 384371046,
+    "handle": "caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_19 caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos",
+    "ok": true,
+    "product_id": 384371063,
+    "handle": "caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_20 caneca-de-natal-papai-noel-e-casinha-com-foto",
+    "ok": true,
+    "product_id": 384371109,
+    "handle": "caneca-de-natal-papai-noel-e-casinha-com-foto-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_anjo caneca-de-natal-anjinho-feito-com-amor-entregue-com-carinho",
+    "ok": true,
+    "product_id": 384371152,
+    "handle": "caneca-de-natal-anjinho-feito-com-amor-entregue-com-carinho-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_biscoito caneca-de-natal-biscoito-um-natal-doce-e-encantado",
+    "ok": true,
+    "product_id": 384371188,
+    "handle": "caneca-de-natal-biscoito-um-natal-doce-e-encantado-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_cervo caneca-de-natal-reninha-natal-e-tempo-de-espalhar-amor",
+    "ok": true,
+    "product_id": 384371231,
+    "handle": "caneca-de-natal-reninha-natal-e-tempo-de-espalhar-amor-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_22 caneca-de-natal-tres-fotos-north-pole",
+    "ok": true,
+    "product_id": 384371283,
+    "handle": "caneca-de-natal-tres-fotos-north-pole-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_21 caneca-de-natal-duas-fotos-com-lampiao-e-treno",
+    "ok": true,
+    "product_id": 384371337,
+    "handle": "caneca-de-natal-duas-fotos-com-lampiao-e-treno-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_boneco caneca-de-natal-boneco-de-neve-que-a-alegria-do-natal-dure-o-ano-inteiro",
+    "ok": true,
+    "product_id": 384371373,
+    "handle": "caneca-de-natal-boneco-de-neve-que-a-alegria-do-natal-dure-o-ano-inteiro-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_25 caneca-de-natal-sagrada-familia-azul-com-duas-fotos",
+    "ok": true,
+    "product_id": 384371413,
+    "handle": "caneca-de-natal-sagrada-familia-azul-com-duas-fotos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
