@@ -1,0 +1,101 @@
+[
+  {
+    "op": "create_product",
+    "ref": "p48_05 caneca-de-natal-3d-quebra-nozes-amor-ternura-e-encanto",
+    "ok": true,
+    "product_id": 384458311,
+    "handle": "caneca-de-natal-3d-quebra-nozes-amor-ternura-e-encanto-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p48_06 caneca-de-natal-3d-anjinho-que-a-esperanca-floresca-neste-natal",
+    "ok": true,
+    "product_id": 384458312,
+    "handle": "caneca-de-natal-3d-anjinho-que-a-esperanca-floresca-neste-natal-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p48_07 caneca-de-natal-3d-urso-polar-sorrisos-lacos-e-magia-no-ar",
+    "ok": true,
+    "product_id": 384458440,
+    "handle": "caneca-de-natal-3d-urso-polar-sorrisos-lacos-e-magia-no-ar-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p48_08 caneca-de-natal-3d-biscoito-que-o-brilho-do-natal-aqueca-sua-alma",
+    "ok": true,
+    "product_id": 384458460,
+    "handle": "caneca-de-natal-3d-biscoito-que-o-brilho-do-natal-aqueca-sua-alma-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p48_09 caneca-de-natal-3d-papai-noel-pequenos-gestos-grandes-milagres-de-amor",
+    "ok": true,
+    "product_id": 384458530,
+    "handle": "caneca-de-natal-3d-papai-noel-pequenos-gestos-grandes-milagres-de-amor-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p48_10 caneca-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar",
+    "ok": true,
+    "product_id": 384458585,
+    "handle": "caneca-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p50_01 caneca-de-natal-presepio-porque-um-menino-nasceu",
+    "ok": true,
+    "product_id": 384458657,
+    "handle": "caneca-de-natal-presepio-porque-um-menino-nasceu-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p50_02 caneca-de-natal-sao-jose-jesus-e-o-nosso-maior-presente",
+    "ok": true,
+    "product_id": 384458724,
+    "handle": "caneca-de-natal-sao-jose-jesus-e-o-nosso-maior-presente-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p50_03 caneca-de-natal-menino-jesus-que-o-nascimento-de-cristo-renove-a-sua-fe",
+    "ok": true,
+    "product_id": 384458799,
+    "handle": "caneca-de-natal-menino-jesus-que-o-nascimento-de-cristo-renove-a-sua-fe-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
