@@ -1,0 +1,123 @@
+[
+  {
+    "op": "create_product",
+    "ref": "p50_04 caneca-de-natal-nossa-senhora-natal-com-jesus-e-natal-de-paz",
+    "ok": true,
+    "product_id": 384459437,
+    "handle": "caneca-de-natal-nossa-senhora-natal-com-jesus-e-natal-de-paz-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p50_05 caneca-de-natal-tres-reis-magos-natal-e-tempo-de-agradecer",
+    "ok": true,
+    "product_id": 384459436,
+    "handle": "caneca-de-natal-tres-reis-magos-natal-e-tempo-de-agradecer-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p50_06 caneca-de-natal-bom-pastor-jesus-e-o-verdadeiro-sentido-do-natal",
+    "ok": true,
+    "product_id": 384459571,
+    "handle": "caneca-de-natal-bom-pastor-jesus-e-o-verdadeiro-sentido-do-natal-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p50_07 caneca-de-natal-anjo-o-natal-e-a-celebracao-do-amor-que-se-fez-luz",
+    "ok": true,
+    "product_id": 384459581,
+    "handle": "caneca-de-natal-anjo-o-natal-e-a-celebracao-do-amor-que-se-fez-luz-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p50_08 caneca-de-natal-presepio-paz-amor-e-as-bencaos-de-jesus",
+    "ok": true,
+    "product_id": 384459683,
+    "handle": "caneca-de-natal-presepio-paz-amor-e-as-bencaos-de-jesus-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p50_09 caneca-de-natal-cordeirinho-celebramos-o-nascimento-do-cordeiro-e-rei",
+    "ok": true,
+    "product_id": 384459716,
+    "handle": "caneca-de-natal-cordeirinho-celebramos-o-nascimento-do-cordeiro-e-rei-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p22_01 caneca-de-natal-papai-noel-classico-com-flores-de-papel",
+    "ok": true,
+    "product_id": 384459826,
+    "handle": "caneca-de-natal-papai-noel-classico-com-flores-de-papel-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p22_02 caneca-de-natal-gatinho-de-gorro-com-rosas-e-neve",
+    "ok": true,
+    "product_id": 384459886,
+    "handle": "caneca-de-natal-gatinho-de-gorro-com-rosas-e-neve-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p22_03 caneca-de-natal-casinha-de-biscoito-e-doces",
+    "ok": true,
+    "product_id": 384459961,
+    "handle": "caneca-de-natal-casinha-de-biscoito-e-doces-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p22_04 caneca-de-natal-trem-de-natal-na-neve",
+    "ok": true,
+    "product_id": 384460032,
+    "handle": "caneca-de-natal-trem-de-natal-na-neve-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p22_05 caneca-de-natal-paisagem-de-inverno-ao-entardecer",
+    "ok": true,
+    "product_id": 384460090,
+    "handle": "caneca-de-natal-paisagem-de-inverno-ao-entardecer-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
