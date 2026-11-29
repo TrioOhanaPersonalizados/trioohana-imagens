@@ -1,0 +1,1965 @@
+{
+ "itens": [
+  {
+   "op": "replace_images",
+   "product_id": 384370060,
+   "ref": "p10_07 caneca-de-natal-boas-festas-celebre-o-que-importa",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/01-caneca-de-natal-boas-festas-celebre-o-que-importa-principal-verde-escuro.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior verde escuro, vista dos dois lados, e arte completa com Papai Noel, pinha, caminhonete com árvore e xadrez dourado"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/02-caneca-de-natal-boas-festas-celebre-o-que-importa-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa vista com a alça à esquerda, mostrando Boas Festas com o rosto sorridente do Papai Noel numa moldura dourada e um lampião verde"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/03-caneca-de-natal-boas-festas-celebre-o-que-importa-centro.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa vista de frente, com a alça atrás e uma pinha com laço verde no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/04-caneca-de-natal-boas-festas-celebre-o-que-importa-lado-direito.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa vista com a alça à direita, mostrando a frase Celebre o que importa: carinho, presença e boas memórias, com uma caminhonete verde levando a árvore"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/05-caneca-de-natal-boas-festas-celebre-o-que-importa-branca.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/06-caneca-de-natal-boas-festas-celebre-o-que-importa-amarelo.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/07-caneca-de-natal-boas-festas-celebre-o-que-importa-azul-claro.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/08-caneca-de-natal-boas-festas-celebre-o-que-importa-azul-medio.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/09-caneca-de-natal-boas-festas-celebre-o-que-importa-azul-escuro.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/10-caneca-de-natal-boas-festas-celebre-o-que-importa-cinza.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/11-caneca-de-natal-boas-festas-celebre-o-que-importa-laranja.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/12-caneca-de-natal-boas-festas-celebre-o-que-importa-lilas.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/13-caneca-de-natal-boas-festas-celebre-o-que-importa-marrom.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/14-caneca-de-natal-boas-festas-celebre-o-que-importa-preta.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/15-caneca-de-natal-boas-festas-celebre-o-que-importa-rosa.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/16-caneca-de-natal-boas-festas-celebre-o-que-importa-verde-claro.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/17-caneca-de-natal-boas-festas-celebre-o-que-importa-verde-escuro.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/18-caneca-de-natal-boas-festas-celebre-o-que-importa-vermelho.webp",
+     "alt": "Caneca de Natal Boas Festas Celebre o que Importa com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/19-caneca-de-natal-boas-festas-celebre-o-que-importa-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-boas-festas-celebre-o-que-importa/01-caneca-de-natal-boas-festas-celebre-o-que-importa-principal-verde-escuro.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384369955,
+   "ref": "p10_06 caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/01-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-principal-vermelho.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior vermelho, vista dos dois lados, e arte completa com Papai Noel na porta, trenó e xadrez vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/02-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor vista com a alça à esquerda, mostrando Boas Festas numa moldura dourada, com o Papai Noel acenando ao lado de uma porta enfeitada com guirlanda"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/03-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-centro.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor vista de frente, com a alça atrás e a estampa no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/04-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-lado-direito.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor vista com a alça à direita, mostrando a frase Que seu lar seja preenchido de amor, paz e bons momentos, em letras brancas sobre o vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/05-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-branca.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/06-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-amarelo.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/07-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-azul-claro.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/08-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-azul-medio.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/09-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-azul-escuro.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/10-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-cinza.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/11-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-laranja.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/12-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-lilas.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/13-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-marrom.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/14-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-preta.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/15-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-rosa.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/16-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-verde-claro.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/17-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-verde-escuro.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/18-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-vermelho.webp",
+     "alt": "Caneca de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/19-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/01-caneca-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370166,
+   "ref": "p10_08 caneca-de-natal-jesus-o-verdadeiro-significado-do-natal",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/01-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-principal-azul-claro.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior azul claro, vista dos dois lados, e arte completa com Sagrada Família, cruz com manto e listras azuis"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/02-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal vista com a alça à esquerda, mostrando a Sagrada Família num medalhão azul, com a frase Jesus, o verdadeiro significado do Natal ao redor"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/03-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-centro.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal vista de frente, com a alça atrás e a estampa no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/04-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-lado-direito.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal vista com a alça à direita, mostrando uma cruz com manto branco num quadro dourado, com laço creme e ramos de pinheiro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/05-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-branca.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/06-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-amarelo.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/07-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-azul-claro.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/08-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-azul-medio.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/09-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-azul-escuro.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/10-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-cinza.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/11-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-laranja.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/12-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-lilas.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/13-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-marrom.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/14-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-preta.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/15-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-rosa.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/16-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-verde-claro.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/17-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-verde-escuro.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/18-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-vermelho.webp",
+     "alt": "Caneca de Natal Jesus o Verdadeiro Significado do Natal com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/19-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-jesus-o-verdadeiro-significado-do-natal/01-caneca-de-natal-jesus-o-verdadeiro-significado-do-natal-principal-azul-claro.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370279,
+   "ref": "p10_09 caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/01-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-principal-azul-escuro.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior azul escuro, vista dos dois lados, e arte completa com Sagrada Família, silhueta do presépio e xadrez azul"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/02-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor vista com a alça à esquerda, mostrando a frase Nasceu o Salvador, que é Cristo, o Senhor, com a Sagrada Família ao centro das letras"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/03-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-centro.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor vista de frente, com a alça atrás e a silhueta do presépio em azul no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/04-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-lado-direito.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor vista com a alça à direita, mostrando uma cruz com manto branco e Feliz Natal num quadro branco sobre xadrez azul"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/05-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-branca.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/06-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-amarelo.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/07-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-azul-claro.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/08-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-azul-medio.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/09-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-azul-escuro.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/10-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-cinza.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/11-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-laranja.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/12-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-lilas.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/13-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-marrom.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/14-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-preta.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/15-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-rosa.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/16-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-verde-claro.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/17-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-verde-escuro.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/18-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-vermelho.webp",
+     "alt": "Caneca de Natal Nasceu o Salvador que É Cristo o Senhor com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/19-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor/01-caneca-de-natal-nasceu-o-salvador-que-e-cristo-o-senhor-principal-azul-escuro.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370377,
+   "ref": "p10_10 caneca-de-natal-a-esperanca-ganhou-nome-jesus",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/01-caneca-de-natal-a-esperanca-ganhou-nome-jesus-principal-verde-claro.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior verde claro, vista dos dois lados, e arte completa com cruz, presépio em silhueta verde e flores brancas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/02-caneca-de-natal-a-esperanca-ganhou-nome-jesus-lado-esquerdo.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus vista com a alça à esquerda, mostrando a frase A esperança ganhou nome: Jesus, com uma cruz de madeira e flores brancas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/03-caneca-de-natal-a-esperanca-ganhou-nome-jesus-centro.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus vista de frente, com a alça atrás e a estampa no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/04-caneca-de-natal-a-esperanca-ganhou-nome-jesus-lado-direito.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus vista com a alça à direita, mostrando Feliz Natal escrito à mão sobre a silhueta verde do presépio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/05-caneca-de-natal-a-esperanca-ganhou-nome-jesus-branca.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/06-caneca-de-natal-a-esperanca-ganhou-nome-jesus-amarelo.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/07-caneca-de-natal-a-esperanca-ganhou-nome-jesus-azul-claro.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/08-caneca-de-natal-a-esperanca-ganhou-nome-jesus-azul-medio.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/09-caneca-de-natal-a-esperanca-ganhou-nome-jesus-azul-escuro.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/10-caneca-de-natal-a-esperanca-ganhou-nome-jesus-cinza.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/11-caneca-de-natal-a-esperanca-ganhou-nome-jesus-laranja.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/12-caneca-de-natal-a-esperanca-ganhou-nome-jesus-lilas.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/13-caneca-de-natal-a-esperanca-ganhou-nome-jesus-marrom.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/14-caneca-de-natal-a-esperanca-ganhou-nome-jesus-preta.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/15-caneca-de-natal-a-esperanca-ganhou-nome-jesus-rosa.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/16-caneca-de-natal-a-esperanca-ganhou-nome-jesus-verde-claro.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/17-caneca-de-natal-a-esperanca-ganhou-nome-jesus-verde-escuro.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/18-caneca-de-natal-a-esperanca-ganhou-nome-jesus-vermelho.webp",
+     "alt": "Caneca de Natal A Esperança Ganhou Nome Jesus com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/19-caneca-de-natal-a-esperanca-ganhou-nome-jesus-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-a-esperanca-ganhou-nome-jesus/01-caneca-de-natal-a-esperanca-ganhou-nome-jesus-principal-verde-claro.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370449,
+   "ref": "p10_11 caneca-de-natal-que-jesus-ilumine-o-seu-natal",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/01-caneca-de-natal-que-jesus-ilumine-o-seu-natal-principal-vermelho.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior vermelho, vista dos dois lados, e arte completa com presépio, ovelhinha, laço creme e xadrez vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/02-caneca-de-natal-que-jesus-ilumine-o-seu-natal-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal vista com a alça à esquerda, mostrando a frase Que Jesus ilumine o seu Natal com a Sagrada Família na manjedoura e uma cruz de madeira"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/03-caneca-de-natal-que-jesus-ilumine-o-seu-natal-centro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal vista de frente, com a alça atrás e um grande laço creme sobre xadrez vermelho no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/04-caneca-de-natal-que-jesus-ilumine-o-seu-natal-lado-direito.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal vista com a alça à direita, mostrando o desejo Que este Natal seja repleto de momentos felizes num quadro branco, com uma ovelhinha sorridente"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/05-caneca-de-natal-que-jesus-ilumine-o-seu-natal-branca.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/06-caneca-de-natal-que-jesus-ilumine-o-seu-natal-amarelo.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/07-caneca-de-natal-que-jesus-ilumine-o-seu-natal-azul-claro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/08-caneca-de-natal-que-jesus-ilumine-o-seu-natal-azul-medio.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/09-caneca-de-natal-que-jesus-ilumine-o-seu-natal-azul-escuro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/10-caneca-de-natal-que-jesus-ilumine-o-seu-natal-cinza.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/11-caneca-de-natal-que-jesus-ilumine-o-seu-natal-laranja.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/12-caneca-de-natal-que-jesus-ilumine-o-seu-natal-lilas.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/13-caneca-de-natal-que-jesus-ilumine-o-seu-natal-marrom.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/14-caneca-de-natal-que-jesus-ilumine-o-seu-natal-preta.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/15-caneca-de-natal-que-jesus-ilumine-o-seu-natal-rosa.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/16-caneca-de-natal-que-jesus-ilumine-o-seu-natal-verde-claro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/17-caneca-de-natal-que-jesus-ilumine-o-seu-natal-verde-escuro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/18-caneca-de-natal-que-jesus-ilumine-o-seu-natal-vermelho.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/19-caneca-de-natal-que-jesus-ilumine-o-seu-natal-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal/01-caneca-de-natal-que-jesus-ilumine-o-seu-natal-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370537,
+   "ref": "p10_12 caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/01-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-principal-vermelho.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior vermelho, vista dos dois lados, e arte completa com anjinho, ursinho, sinos e listras vermelhas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/02-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho vista com a alça à esquerda, mostrando Feliz Natal num quadro branco com um anjinho de vestido vermelho e velas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/03-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-centro.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho vista de frente, com a alça atrás e uma pinha com laço vermelho no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/04-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-lado-direito.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho vista com a alça à direita, mostrando Tempo de celebrar num quadro branco, com um ursinho de laço, chocolate quente e sinos dourados"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/05-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-branca.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/06-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-amarelo.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/07-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-azul-claro.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/08-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-azul-medio.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/09-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-azul-escuro.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/10-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-cinza.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/11-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-laranja.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/12-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-lilas.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/13-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-marrom.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/14-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-preta.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/15-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-rosa.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/16-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-verde-claro.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/17-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-verde-escuro.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/18-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-vermelho.webp",
+     "alt": "Caneca de Natal Feliz Natal Tempo de Celebrar com Anjo e Ursinho com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/19-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho/01-caneca-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370625,
+   "ref": "p10_13 caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/01-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-principal-vermelho.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior vermelho, vista dos dois lados, e arte completa com gatinho de óculos e gorro, casinha com neve e listras vermelhas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/02-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar vista com a alça à esquerda, mostrando Feliz Natal com um gatinho laranja de óculos escuros, gorro e cachecol"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/03-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-centro.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar vista de frente, com a alça atrás e uma casinha com neve e presentes no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/04-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-lado-direito.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar vista com a alça à direita, mostrando a frase O melhor presente é ter com quem celebrar num quadro branco"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/05-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-branca.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/06-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-amarelo.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/07-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-azul-claro.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/08-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-azul-medio.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/09-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-azul-escuro.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/10-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-cinza.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/11-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-laranja.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/12-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-lilas.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/13-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-marrom.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/14-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-preta.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/15-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-rosa.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/16-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-verde-claro.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/17-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-verde-escuro.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/18-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-vermelho.webp",
+     "alt": "Caneca de Natal Gatinho O Melhor Presente É Ter com Quem Celebrar com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/19-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar/01-caneca-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370714,
+   "ref": "p10_14 caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/01-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-principal-vermelho.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior vermelho, vista dos dois lados, e arte completa com cachorrinho de óculos e gorro, casinha com neve e listras vermelhas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/02-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar vista com a alça à esquerda, mostrando Feliz Natal com um cachorrinho spitz de óculos escuros, gorro e cachecol"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/03-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-centro.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar vista de frente, com a alça atrás e uma casinha com neve e presentes no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/04-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-lado-direito.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar vista com a alça à direita, mostrando a frase O melhor presente é ter com quem celebrar num quadro branco"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/05-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-branca.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/06-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-amarelo.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/07-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-azul-claro.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/08-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-azul-medio.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/09-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-azul-escuro.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/10-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-cinza.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/11-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-laranja.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/12-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-lilas.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/13-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-marrom.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/14-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-preta.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/15-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-rosa.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/16-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-verde-claro.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/17-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-verde-escuro.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/18-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-vermelho.webp",
+     "alt": "Caneca de Natal Cachorrinho O Melhor Presente É Ter com Quem Celebrar com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/19-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar/01-caneca-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370774,
+   "ref": "p10_15 caneca-de-natal-voce-alegrou-o-meu-ano",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/01-caneca-de-natal-voce-alegrou-o-meu-ano-principal-vermelho.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior vermelho, vista dos dois lados, e arte completa com biscoito de gengibre, chocolate quente, lampião e molduras douradas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/02-caneca-de-natal-voce-alegrou-o-meu-ano-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano vista com a alça à esquerda, mostrando a frase Você alegrou o meu ano numa moldura dourada, com um biscoito de gengibre sorridente"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/03-caneca-de-natal-voce-alegrou-o-meu-ano-centro.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano vista de frente, com a alça atrás e uma caneca de chocolate quente com marshmallow no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/04-caneca-de-natal-voce-alegrou-o-meu-ano-lado-direito.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano vista com a alça à direita, mostrando Feliz Natal em letras brancas numa moldura dourada, com cachecol xadrez e lampião aceso"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/05-caneca-de-natal-voce-alegrou-o-meu-ano-branca.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/06-caneca-de-natal-voce-alegrou-o-meu-ano-amarelo.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/07-caneca-de-natal-voce-alegrou-o-meu-ano-azul-claro.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/08-caneca-de-natal-voce-alegrou-o-meu-ano-azul-medio.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/09-caneca-de-natal-voce-alegrou-o-meu-ano-azul-escuro.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/10-caneca-de-natal-voce-alegrou-o-meu-ano-cinza.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/11-caneca-de-natal-voce-alegrou-o-meu-ano-laranja.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/12-caneca-de-natal-voce-alegrou-o-meu-ano-lilas.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/13-caneca-de-natal-voce-alegrou-o-meu-ano-marrom.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/14-caneca-de-natal-voce-alegrou-o-meu-ano-preta.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/15-caneca-de-natal-voce-alegrou-o-meu-ano-rosa.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/16-caneca-de-natal-voce-alegrou-o-meu-ano-verde-claro.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/17-caneca-de-natal-voce-alegrou-o-meu-ano-verde-escuro.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/18-caneca-de-natal-voce-alegrou-o-meu-ano-vermelho.webp",
+     "alt": "Caneca de Natal Você Alegrou o Meu Ano com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/19-caneca-de-natal-voce-alegrou-o-meu-ano-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-voce-alegrou-o-meu-ano/01-caneca-de-natal-voce-alegrou-o-meu-ano-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370978,
+   "ref": "p10_16 caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/01-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-principal-verde-escuro.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior verde escuro, vista dos dois lados, e arte completa com Papai Noel de gorro verde, lampião, chocolate quente e listras verdes"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/02-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços vista com a alça à esquerda, mostrando a frase Um brinde aos encontros, aos abraços e às boas lembranças, com o Papai Noel de gorro verde e um lampião"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/03-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-centro.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços vista de frente, com a alça atrás e a estampa no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/04-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-lado-direito.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços vista com a alça à direita, mostrando Feliz Natal em letras verdes num quadro branco, com uma xícara de chocolate quente e ramos de folhas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/05-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-branca.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/06-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-amarelo.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/07-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-azul-claro.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/08-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-azul-medio.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/09-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-azul-escuro.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/10-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-cinza.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/11-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-laranja.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/12-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-lilas.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/13-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-marrom.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/14-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-preta.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/15-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-rosa.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/16-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-verde-claro.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/17-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-verde-escuro.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/18-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-vermelho.webp",
+     "alt": "Caneca de Natal Um Brinde aos Encontros e aos Abraços com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/19-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos/01-caneca-de-natal-um-brinde-aos-encontros-e-aos-abracos-principal-verde-escuro.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384370977,
+   "ref": "p10_17 caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/01-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-principal-vermelho.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior vermelho, vista dos dois lados, e arte completa com caminhonete vermelha com árvore, lampião, Papai Noel e listras vermelhas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/02-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa vista com a alça à esquerda, mostrando a frase Paz no coração, amor no lar e alegria à mesa, com uma caminhonete vermelha levando a árvore"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/03-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-centro.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa vista de frente, com a alça atrás e um lampião numa moldura dourada no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/04-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-lado-direito.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa vista com a alça à direita, mostrando o Papai Noel sorridente com Feliz Natal num cartão branco com selo de cera"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/05-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-branca.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/06-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-amarelo.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/07-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-azul-claro.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/08-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-azul-medio.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/09-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-azul-escuro.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/10-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-cinza.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/11-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-laranja.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/12-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-lilas.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/13-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-marrom.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/14-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-preta.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/15-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-rosa.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/16-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-verde-claro.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/17-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-verde-escuro.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/18-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-vermelho.webp",
+     "alt": "Caneca de Natal Caminhonete Vermelha Paz no Coração e Alegria à Mesa com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/19-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa/01-caneca-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384371046,
+   "ref": "p10_18 caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/01-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-principal-vermelho.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior vermelho, vista dos dois lados, e arte completa com Papai Noel com sino, casinha com neve, biscoito de gengibre e listras vermelhas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/02-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel vista com a alça à esquerda, mostrando a frase Natal, tempo de amor e renovação num quadro branco, com um biscoito de gengibre e sinos dourados"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/03-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-centro.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel vista de frente, com a alça atrás e uma casinha coberta de neve no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/04-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-lado-direito.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel vista com a alça à direita, mostrando o Papai Noel tocando o sino e Feliz Natal em letras vermelhas, ao lado de um lampião aceso"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/05-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-branca.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/06-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-amarelo.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/07-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-azul-claro.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/08-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-azul-medio.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/09-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-azul-escuro.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/10-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-cinza.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/11-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-laranja.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/12-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-lilas.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/13-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-marrom.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/14-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-preta.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/15-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-rosa.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/16-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-verde-claro.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/17-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-verde-escuro.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/18-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-vermelho.webp",
+     "alt": "Caneca de Natal Tempo de Amor e Renovação com Papai Noel com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/19-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel/01-caneca-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384371063,
+   "ref": "p10_19 caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/01-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-principal-vermelho.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior vermelho, vista dos dois lados, e arte completa com ursinho de cachecol, carta de Natal, laço dourado e xadrez vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/02-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos vista com a alça à esquerda, mostrando a frase Que seu Natal seja marcado por bons momentos em letras grandes, com um ursinho de cachecol e um lampião"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/03-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-centro.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos vista de frente, com a alça atrás e a estampa no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/04-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-lado-direito.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos vista com a alça à direita, mostrando Boas Festas num cartão branco com uma carta lacrada e ramos de azevinho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/05-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-branca.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/06-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-amarelo.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/07-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-azul-claro.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/08-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-azul-medio.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/09-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-azul-escuro.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/10-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-cinza.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/11-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-laranja.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/12-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-lilas.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/13-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-marrom.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/14-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-preta.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/15-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-rosa.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/16-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-verde-claro.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/17-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-verde-escuro.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/18-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-vermelho.webp",
+     "alt": "Caneca de Natal Que Seu Natal Seja Marcado por Bons Momentos com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/19-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos/01-caneca-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384371109,
+   "ref": "p10_20 caneca-de-natal-papai-noel-e-casinha-com-foto",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/01-caneca-de-natal-papai-noel-e-casinha-com-foto-principal-vermelho.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior vermelho, vista dos dois lados, e arte completa com Papai Noel com saco de presentes, casinha com neve e moldura para foto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/02-caneca-de-natal-papai-noel-e-casinha-com-foto-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto vista com a alça à esquerda, mostrando uma moldura branca para a sua foto, com o Papai Noel carregando o saco de presentes"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/03-caneca-de-natal-papai-noel-e-casinha-com-foto-centro.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto vista de frente, com a alça atrás e a estampa no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/04-caneca-de-natal-papai-noel-e-casinha-com-foto-lado-direito.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto vista com a alça à direita, mostrando Feliz Natal num cartão branco, com uma casinha coberta de neve"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/05-caneca-de-natal-papai-noel-e-casinha-com-foto-branca.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/06-caneca-de-natal-papai-noel-e-casinha-com-foto-amarelo.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/07-caneca-de-natal-papai-noel-e-casinha-com-foto-azul-claro.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/08-caneca-de-natal-papai-noel-e-casinha-com-foto-azul-medio.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/09-caneca-de-natal-papai-noel-e-casinha-com-foto-azul-escuro.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/10-caneca-de-natal-papai-noel-e-casinha-com-foto-cinza.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/11-caneca-de-natal-papai-noel-e-casinha-com-foto-laranja.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/12-caneca-de-natal-papai-noel-e-casinha-com-foto-lilas.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/13-caneca-de-natal-papai-noel-e-casinha-com-foto-marrom.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/14-caneca-de-natal-papai-noel-e-casinha-com-foto-preta.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/15-caneca-de-natal-papai-noel-e-casinha-com-foto-rosa.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/16-caneca-de-natal-papai-noel-e-casinha-com-foto-verde-claro.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/17-caneca-de-natal-papai-noel-e-casinha-com-foto-verde-escuro.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/18-caneca-de-natal-papai-noel-e-casinha-com-foto-vermelho.webp",
+     "alt": "Caneca de Natal Papai Noel e Casinha com Foto com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/19-caneca-de-natal-papai-noel-e-casinha-com-foto-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-papai-noel-e-casinha-com-foto/01-caneca-de-natal-papai-noel-e-casinha-com-foto-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384371337,
+   "ref": "p10_21 caneca-de-natal-duas-fotos-com-lampiao-e-treno",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/01-caneca-de-natal-duas-fotos-com-lampiao-e-treno-principal-vermelho.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior vermelho, vista dos dois lados, e arte completa com duas molduras douradas para fotos, lampião, biscoito de gengibre e trenó"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/02-caneca-de-natal-duas-fotos-com-lampiao-e-treno-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó vista com a alça à esquerda, mostrando uma moldura dourada em arco para a primeira foto, com um biscoito de gengibre e uma estrela"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/03-caneca-de-natal-duas-fotos-com-lampiao-e-treno-centro.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó vista de frente, com a alça atrás e um lampião vermelho aceso no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/04-caneca-de-natal-duas-fotos-com-lampiao-e-treno-lado-direito.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó vista com a alça à direita, mostrando uma moldura dourada com laço para a segunda foto, com um trenó cheio de presentes"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/05-caneca-de-natal-duas-fotos-com-lampiao-e-treno-branca.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/06-caneca-de-natal-duas-fotos-com-lampiao-e-treno-amarelo.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/07-caneca-de-natal-duas-fotos-com-lampiao-e-treno-azul-claro.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/08-caneca-de-natal-duas-fotos-com-lampiao-e-treno-azul-medio.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/09-caneca-de-natal-duas-fotos-com-lampiao-e-treno-azul-escuro.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/10-caneca-de-natal-duas-fotos-com-lampiao-e-treno-cinza.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/11-caneca-de-natal-duas-fotos-com-lampiao-e-treno-laranja.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/12-caneca-de-natal-duas-fotos-com-lampiao-e-treno-lilas.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/13-caneca-de-natal-duas-fotos-com-lampiao-e-treno-marrom.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/14-caneca-de-natal-duas-fotos-com-lampiao-e-treno-preta.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/15-caneca-de-natal-duas-fotos-com-lampiao-e-treno-rosa.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/16-caneca-de-natal-duas-fotos-com-lampiao-e-treno-verde-claro.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/17-caneca-de-natal-duas-fotos-com-lampiao-e-treno-verde-escuro.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/18-caneca-de-natal-duas-fotos-com-lampiao-e-treno-vermelho.webp",
+     "alt": "Caneca de Natal Duas Fotos com Lampião e Trenó com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/19-caneca-de-natal-duas-fotos-com-lampiao-e-treno-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-duas-fotos-com-lampiao-e-treno/01-caneca-de-natal-duas-fotos-com-lampiao-e-treno-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384371283,
+   "ref": "p10_22 caneca-de-natal-tres-fotos-north-pole",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/01-caneca-de-natal-tres-fotos-north-pole-principal-vermelho.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior vermelho, vista dos dois lados, e arte completa com três molduras douradas para fotos, placa North Pole, pinha e listras vermelhas"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/02-caneca-de-natal-tres-fotos-north-pole-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole vista com a alça à esquerda, mostrando duas molduras douradas para fotos, com um poste de luz e laços vermelhos"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/03-caneca-de-natal-tres-fotos-north-pole-centro.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole vista de frente, com a alça atrás e a placa North Pole no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/04-caneca-de-natal-tres-fotos-north-pole-lado-direito.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole vista com a alça à direita, mostrando a terceira moldura para foto, com pinha e laço"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/05-caneca-de-natal-tres-fotos-north-pole-branca.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/06-caneca-de-natal-tres-fotos-north-pole-amarelo.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/07-caneca-de-natal-tres-fotos-north-pole-azul-claro.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/08-caneca-de-natal-tres-fotos-north-pole-azul-medio.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/09-caneca-de-natal-tres-fotos-north-pole-azul-escuro.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/10-caneca-de-natal-tres-fotos-north-pole-cinza.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/11-caneca-de-natal-tres-fotos-north-pole-laranja.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/12-caneca-de-natal-tres-fotos-north-pole-lilas.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/13-caneca-de-natal-tres-fotos-north-pole-marrom.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/14-caneca-de-natal-tres-fotos-north-pole-preta.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/15-caneca-de-natal-tres-fotos-north-pole-rosa.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/16-caneca-de-natal-tres-fotos-north-pole-verde-claro.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/17-caneca-de-natal-tres-fotos-north-pole-verde-escuro.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/18-caneca-de-natal-tres-fotos-north-pole-vermelho.webp",
+     "alt": "Caneca de Natal Três Fotos North Pole com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-tres-fotos-north-pole/19-caneca-de-natal-tres-fotos-north-pole-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-tres-fotos-north-pole/01-caneca-de-natal-tres-fotos-north-pole-principal-vermelho.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384406865,
+   "ref": "p10_23 caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/01-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-principal-azul-medio.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior azul médio, vista dos dois lados, e arte completa com presépio, Sagrada Família, moldura para foto e listras azuis"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/02-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto vista com a alça à esquerda, mostrando uma moldura branca para a sua foto, com a Sagrada Família e uma ovelhinha"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/03-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-centro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto vista de frente, com a alça atrás e a estampa no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/04-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-lado-direito.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto vista com a alça à direita, mostrando a frase Que Jesus ilumine o seu Natal em letras brancas, ao lado da manjedoura"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/05-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-branca.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/06-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-amarelo.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/07-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-azul-claro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/08-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-azul-medio.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/09-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-azul-escuro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/10-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-cinza.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/11-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-laranja.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/12-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-lilas.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/13-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-marrom.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/14-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-preta.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/15-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-rosa.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/16-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-verde-claro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/17-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-verde-escuro.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/18-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-vermelho.webp",
+     "alt": "Caneca de Natal Que Jesus Ilumine o Seu Natal com Foto com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/19-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto/01-caneca-de-natal-que-jesus-ilumine-o-seu-natal-com-foto-principal-azul-medio.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384406866,
+   "ref": "p10_24 caneca-de-natal-dourada-boas-festas-com-duas-fotos",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/01-caneca-de-natal-dourada-boas-festas-com-duas-fotos-principal-amarelo.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior amarelo, vista dos dois lados, e arte completa com Papai Noel dourado, estrela, pinha, chocolate quente e duas molduras para fotos"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/02-caneca-de-natal-dourada-boas-festas-com-duas-fotos-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos vista com a alça à esquerda, mostrando Boas Festas com o Papai Noel de gorro dourado, uma estrela e uma moldura em arco para foto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/03-caneca-de-natal-dourada-boas-festas-com-duas-fotos-centro.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos vista de frente, com a alça atrás e a frase Que este Natal seja repleto de momentos felizes no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/04-caneca-de-natal-dourada-boas-festas-com-duas-fotos-lado-direito.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos vista com a alça à direita, mostrando uma moldura dourada para a segunda foto, com uma xícara de chocolate quente"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/05-caneca-de-natal-dourada-boas-festas-com-duas-fotos-branca.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/06-caneca-de-natal-dourada-boas-festas-com-duas-fotos-amarelo.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/07-caneca-de-natal-dourada-boas-festas-com-duas-fotos-azul-claro.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/08-caneca-de-natal-dourada-boas-festas-com-duas-fotos-azul-medio.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/09-caneca-de-natal-dourada-boas-festas-com-duas-fotos-azul-escuro.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/10-caneca-de-natal-dourada-boas-festas-com-duas-fotos-cinza.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/11-caneca-de-natal-dourada-boas-festas-com-duas-fotos-laranja.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/12-caneca-de-natal-dourada-boas-festas-com-duas-fotos-lilas.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/13-caneca-de-natal-dourada-boas-festas-com-duas-fotos-marrom.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/14-caneca-de-natal-dourada-boas-festas-com-duas-fotos-preta.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/15-caneca-de-natal-dourada-boas-festas-com-duas-fotos-rosa.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/16-caneca-de-natal-dourada-boas-festas-com-duas-fotos-verde-claro.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/17-caneca-de-natal-dourada-boas-festas-com-duas-fotos-verde-escuro.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/18-caneca-de-natal-dourada-boas-festas-com-duas-fotos-vermelho.webp",
+     "alt": "Caneca de Natal Dourada Boas Festas com Duas Fotos com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/19-caneca-de-natal-dourada-boas-festas-com-duas-fotos-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-dourada-boas-festas-com-duas-fotos/01-caneca-de-natal-dourada-boas-festas-com-duas-fotos-principal-amarelo.webp"
+  },
+  {
+   "op": "replace_images",
+   "product_id": 384371413,
+   "ref": "p10_25 caneca-de-natal-sagrada-familia-azul-com-duas-fotos",
+   "images": [
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/01-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-principal-azul-escuro.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior azul escuro, vista dos dois lados, e arte completa com Sagrada Família, lampião, xadrez azul e duas molduras douradas para fotos"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/02-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-lado-esquerdo.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos vista com a alça à esquerda, mostrando uma moldura dourada para foto, com a Sagrada Família, um lampião azul e ramos de pinheiro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/03-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-centro.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos vista de frente, com a alça atrás e a estampa no centro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/04-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-lado-direito.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos vista com a alça à direita, mostrando a segunda moldura para foto, com Feliz Natal escrito à mão sobre o xadrez azul"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/05-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-branca.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos toda branca, vista dos dois lados, e arte completa",
+     "variant_value": "Branca"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/06-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-amarelo.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior amarelo, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Amarelo"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/07-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-azul-claro.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior azul claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/08-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-azul-medio.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior azul médio, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Médio"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/09-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-azul-escuro.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior azul escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Azul Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/10-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-cinza.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior cinza, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Cinza"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/11-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-laranja.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior laranja, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Laranja"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/12-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-lilas.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior lilás, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Lilás"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/13-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-marrom.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior marrom, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Marrom"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/14-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-preta.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior preto, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Preto"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/15-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-rosa.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior rosa, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Rosa"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/16-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-verde-claro.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior verde claro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Claro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/17-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-verde-escuro.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior verde escuro, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Verde Escuro"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/18-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-vermelho.webp",
+     "alt": "Caneca de Natal Sagrada Família Azul com Duas Fotos com alça e interior vermelho, vista dos dois lados, e arte completa",
+     "variant_value": "Alça e Interior Vermelho"
+    },
+    {
+     "file": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/19-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-embalagem.webp",
+     "alt": "Opções de embalagem para presente da caneca: Todo Amor do Mundo, Natalina, Hoje é o Seu Dia ou sem embalagem"
+    }
+   ],
+   "principal": "canecas/caneca-de-natal-sagrada-familia-azul-com-duas-fotos/01-caneca-de-natal-sagrada-familia-azul-com-duas-fotos-principal-azul-escuro.webp"
+  }
+ ],
+ "paralelo": 2
+}
