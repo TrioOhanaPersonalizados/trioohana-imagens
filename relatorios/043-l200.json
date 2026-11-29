@@ -1,0 +1,79 @@
+[
+  {
+    "op": "create_product",
+    "ref": "p53_06 caneca-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz",
+    "ok": true,
+    "product_id": 384444625,
+    "handle": "caneca-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_07 caneca-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal",
+    "ok": true,
+    "product_id": 384444624,
+    "handle": "caneca-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_08 caneca-de-natal-dourado-coruja-acredite-na-magia-do-natal",
+    "ok": true,
+    "product_id": 384444767,
+    "handle": "caneca-de-natal-dourado-coruja-acredite-na-magia-do-natal-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p48_01 caneca-de-natal-3d-rena-que-a-magia-do-natal-floresca-no-seu-coracao",
+    "ok": true,
+    "product_id": 384444782,
+    "handle": "caneca-de-natal-3d-rena-que-a-magia-do-natal-floresca-no-seu-coracao-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p48_02 caneca-de-natal-3d-boneco-de-neve-um-natal-doce-leve-e-cheio-de-amor",
+    "ok": true,
+    "product_id": 384444902,
+    "handle": "caneca-de-natal-3d-boneco-de-neve-um-natal-doce-leve-e-cheio-de-amor-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p48_03 caneca-de-natal-3d-duende-que-a-luz-do-natal-ilumine-seus-sonhos",
+    "ok": true,
+    "product_id": 384444944,
+    "handle": "caneca-de-natal-3d-duende-que-a-luz-do-natal-ilumine-seus-sonhos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p48_04 caneca-de-natal-3d-pinguim-natal-e-carinho-em-cada-detalhe",
+    "ok": true,
+    "product_id": 384445048,
+    "handle": "caneca-de-natal-3d-pinguim-natal-e-carinho-em-cada-detalhe-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
