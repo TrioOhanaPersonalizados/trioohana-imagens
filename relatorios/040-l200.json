@@ -1,0 +1,57 @@
+[
+  {
+    "op": "create_product",
+    "ref": "p51_04 caneca-de-natal-bordado-papai-noel-a-nossa-uniao-e-o-maior-presente",
+    "ok": true,
+    "product_id": 384430160,
+    "handle": "caneca-de-natal-bordado-papai-noel-a-nossa-uniao-e-o-maior-presente-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p51_05 caneca-de-natal-bordado-pinguim-natal-e-onde-a-familia-esta-reunida",
+    "ok": true,
+    "product_id": 384430161,
+    "handle": "caneca-de-natal-bordado-pinguim-natal-e-onde-a-familia-esta-reunida-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p51_06 caneca-de-natal-bordado-ursinho-luz-paz-e-gratidao",
+    "ok": true,
+    "product_id": 384430316,
+    "handle": "caneca-de-natal-bordado-ursinho-luz-paz-e-gratidao-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p51_07 caneca-de-natal-bordado-urso-polar-entre-risadas-e-abracos",
+    "ok": true,
+    "product_id": 384430342,
+    "handle": "caneca-de-natal-bordado-urso-polar-entre-risadas-e-abracos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p51_08 caneca-de-natal-bordado-boneco-de-neve-motivos-para-sorrir-e-agradecer",
+    "ok": true,
+    "product_id": 384430430,
+    "handle": "caneca-de-natal-bordado-boneco-de-neve-motivos-para-sorrir-e-agradecer-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
