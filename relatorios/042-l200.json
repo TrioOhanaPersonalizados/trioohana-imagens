@@ -1,0 +1,79 @@
+[
+  {
+    "op": "create_product",
+    "ref": "cap_12 caneca-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao",
+    "ok": true,
+    "product_id": 384444111,
+    "handle": "caneca-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_08 caneca-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua",
+    "ok": true,
+    "product_id": 384444110,
+    "handle": "caneca-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_01 caneca-de-natal-dourado-coelhinho-entao-e-natal",
+    "ok": true,
+    "product_id": 384444194,
+    "handle": "caneca-de-natal-dourado-coelhinho-entao-e-natal-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_02 caneca-de-natal-dourado-rena-o-maior-presente-e-estar-presente",
+    "ok": true,
+    "product_id": 384444195,
+    "handle": "caneca-de-natal-dourado-rena-o-maior-presente-e-estar-presente-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_03 caneca-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos",
+    "ok": true,
+    "product_id": 384444266,
+    "handle": "caneca-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_04 caneca-de-natal-dourado-ursinho-natal-e-recomeco",
+    "ok": true,
+    "product_id": 384444273,
+    "handle": "caneca-de-natal-dourado-ursinho-natal-e-recomeco-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_05 caneca-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer",
+    "ok": true,
+    "product_id": 384444338,
+    "handle": "caneca-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
