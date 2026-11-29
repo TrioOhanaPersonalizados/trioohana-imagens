@@ -1,0 +1,13 @@
+[
+  {
+    "op": "create_product",
+    "ref": "eco30x40_01 ecobag-de-algodao-cru-personalizada-do-seu-jeito-com-nome-foto-frase-ou-logo-30x40cm",
+    "ok": true,
+    "product_id": 384481505,
+    "handle": "ecobag-de-algodao-cru-personalizada-do-seu-jeito-com-nome-foto-frase-ou-logo-30x40cm",
+    "imagens": 5,
+    "variacoes": 2,
+    "variacoes_vinculadas": 0,
+    "published": false
+  }
+]
