@@ -26,7 +26,7 @@ ALT_FMT = os.environ.get("ALT_FMT", "seo")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
-def api(method, path, body=None, tries=4, base=None):
+def api(method, path, body=None, tries=8, base=None):
     data = None if body is None else json.dumps(body).encode()
     for i in range(tries):
         req = urllib.request.Request((base or BASE) + path, data=data, method=method, headers={
@@ -41,7 +41,7 @@ def api(method, path, body=None, tries=4, base=None):
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:500]
             if e.code == 429 or e.code >= 500:
-                time.sleep(2 * (i + 1)); continue
+                time.sleep(min(3 * (i + 1), 15)); continue
             raise RuntimeError(f"{method} {path} -> HTTP {e.code}: {msg}")
     raise RuntimeError(f"{method} {path} falhou após {tries} tentativas")
 
@@ -130,11 +130,11 @@ def op_create_product(it):
     for pos, im in enumerate(imgs, 1):
         ids[im["file"]] = upload_image(pid, im["file"], im.get("alt"), pos)
     by_value = {im["variant_value"]: ids[im["file"]] for im in imgs if im.get("variant_value")}
-    linked = 0
-    for v in prod["variants"]:
-        val = (v.get("values") or [{}])[0].get("pt")
-        if val in by_value:
-            api("PUT", f"/products/{pid}/variants/{v['id']}", {"image_id": by_value[val]}); linked += 1
+    tarefas = [(v['id'], by_value[(v.get("values") or [{}])[0].get("pt")]) for v in prod["variants"]
+               if (v.get("values") or [{}])[0].get("pt") in by_value]
+    with ThreadPoolExecutor(3) as ex:
+        list(ex.map(lambda t: api("PUT", f"/products/{pid}/variants/{t[0]}", {"image_id": t[1]}), tarefas))
+    linked = len(tarefas)
     check = api("GET", f"/products/{pid}")
     return {"ok": True, "product_id": pid, "handle": check["handle"].get("pt"), "imagens": len(check["images"]),
             "variacoes": len(check["variants"]), "variacoes_vinculadas": linked, "published": check["published"]}
@@ -212,15 +212,20 @@ def main(job_path):
     if not TOKEN:
         sys.exit("NUVEMSHOP_TOKEN não configurado nos secrets do repositório.")
     job = json.loads(pathlib.Path(job_path).read_text())
-    out = []
-    for it in job["itens"]:
+    def roda(it):
         try:
             res = OPS[it["op"]](it)
         except Exception as e:
             res = {"ok": False, "erro": str(e)}
         res = {"op": it["op"], "ref": it.get("ref"), **res}
-        print(json.dumps(res, ensure_ascii=False))
-        out.append(res)
+        print(json.dumps(res, ensure_ascii=False), flush=True)
+        return res
+    par = job.get("paralelo", 1)
+    if par > 1:
+        with ThreadPoolExecutor(par) as ex:
+            out = list(ex.map(roda, job["itens"]))
+    else:
+        out = [roda(it) for it in job["itens"]]
     rep = ROOT / "relatorios" / (pathlib.Path(job_path).stem + ".json")
     rep.parent.mkdir(exist_ok=True)
     rep.write_text(json.dumps(out, ensure_ascii=False, indent=2))
