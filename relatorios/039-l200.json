@@ -1,0 +1,68 @@
+[
+  {
+    "op": "create_product",
+    "ref": "p46_pinguim caneca-de-natal-pinguim-um-presente-cheio-de-carinho",
+    "ok": true,
+    "product_id": 384429358,
+    "handle": "caneca-de-natal-pinguim-um-presente-cheio-de-carinho-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_soldado caneca-de-natal-quebra-nozes-pequenos-gestos-grandes-emocoes",
+    "ok": true,
+    "product_id": 384429357,
+    "handle": "caneca-de-natal-quebra-nozes-pequenos-gestos-grandes-emocoes-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_urso caneca-de-natal-ursinho-um-carinho-especial-para-voce",
+    "ok": true,
+    "product_id": 384429566,
+    "handle": "caneca-de-natal-ursinho-um-carinho-especial-para-voce-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p51_01 caneca-de-natal-bordado-boneco-de-neve-meu-melhor-presente-e-estar-com-voces",
+    "ok": true,
+    "product_id": 384429567,
+    "handle": "caneca-de-natal-bordado-boneco-de-neve-meu-melhor-presente-e-estar-com-voces-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p51_02 caneca-de-natal-bordado-corujinha-amor-e-uniao",
+    "ok": true,
+    "product_id": 384429701,
+    "handle": "caneca-de-natal-bordado-corujinha-amor-e-uniao-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p51_03 caneca-de-natal-bordado-esquilo-o-amor-da-minha-familia",
+    "ok": true,
+    "product_id": 384429741,
+    "handle": "caneca-de-natal-bordado-esquilo-o-amor-da-minha-familia-325ml",
+    "imagens": 19,
+    "variacoes": 56,
+    "variacoes_vinculadas": 56,
+    "published": true
+  }
+]
