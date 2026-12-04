@@ -1,0 +1,74 @@
+[
+  {
+    "op": "rebuild",
+    "ref": "p10_06 J caneca-de-chopp-jateada-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-475ml",
+    "ok": true,
+    "product_id": 385701443,
+    "handle": "caneca-de-chopp-jateada-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_06 V caneca-de-chopp-transparente-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-475ml",
+    "ok": true,
+    "product_id": 385711374,
+    "handle": "caneca-de-chopp-transparente-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_06 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-550ml",
+    "ok": true,
+    "product_id": 385711373,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_07 J caneca-de-chopp-jateada-de-natal-boas-festas-celebre-o-que-importa-475ml",
+    "ok": true,
+    "product_id": 385711377,
+    "handle": "caneca-de-chopp-jateada-de-natal-boas-festas-celebre-o-que-importa-475ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 1,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_07 V caneca-de-chopp-transparente-de-natal-boas-festas-celebre-o-que-importa-475ml",
+    "ok": true,
+    "product_id": 385701444,
+    "handle": "caneca-de-chopp-transparente-de-natal-boas-festas-celebre-o-que-importa-475ml",
+    "valores": [
+      "Vidro Degradê Verde",
+      "Vidro Transparente"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_07 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-boas-festas-celebre-o-que-importa-550ml",
+    "ok": true,
+    "product_id": 385711381,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-boas-festas-celebre-o-que-importa-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
