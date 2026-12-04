@@ -1,0 +1,200 @@
+[
+  {
+    "op": "create_product",
+    "ref": "sjorge_3 J caneca-de-chopp-jateada-sao-jorge-meu-protetor-lua-475ml",
+    "ok": true,
+    "product_id": 385728421,
+    "handle": "caneca-de-chopp-jateada-sao-jorge-meu-protetor-lua-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_3 V caneca-de-chopp-transparente-sao-jorge-meu-protetor-lua-475ml",
+    "ok": true,
+    "product_id": 385728420,
+    "handle": "caneca-de-chopp-transparente-sao-jorge-meu-protetor-lua-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_3 5 caneca-de-chopp-transparente-base-trabalhada-sao-jorge-meu-protetor-lua-550ml",
+    "ok": true,
+    "product_id": 385728419,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-sao-jorge-meu-protetor-lua-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_4 J caneca-de-chopp-jateada-sao-jorge-silhueta-rogai-por-nos-475ml",
+    "ok": true,
+    "product_id": 385728431,
+    "handle": "caneca-de-chopp-jateada-sao-jorge-silhueta-rogai-por-nos-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_4 V caneca-de-chopp-transparente-sao-jorge-silhueta-rogai-por-nos-475ml",
+    "ok": true,
+    "product_id": 385728433,
+    "handle": "caneca-de-chopp-transparente-sao-jorge-silhueta-rogai-por-nos-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_4 5 caneca-de-chopp-transparente-base-trabalhada-sao-jorge-silhueta-rogai-por-nos-550ml",
+    "ok": true,
+    "product_id": 385728434,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-sao-jorge-silhueta-rogai-por-nos-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_6 J caneca-de-chopp-jateada-salve-sao-jorge-protetor-guerreiro-475ml",
+    "ok": true,
+    "product_id": 385728449,
+    "handle": "caneca-de-chopp-jateada-salve-sao-jorge-protetor-guerreiro-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_6 V caneca-de-chopp-transparente-salve-sao-jorge-protetor-guerreiro-475ml",
+    "ok": true,
+    "product_id": 385728451,
+    "handle": "caneca-de-chopp-transparente-salve-sao-jorge-protetor-guerreiro-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_6 5 caneca-de-chopp-transparente-base-trabalhada-salve-sao-jorge-protetor-guerreiro-550ml",
+    "ok": true,
+    "product_id": 385728453,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-salve-sao-jorge-protetor-guerreiro-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_7 J caneca-de-chopp-jateada-sou-devoto-de-sao-jorge-475ml",
+    "ok": true,
+    "product_id": 385728462,
+    "handle": "caneca-de-chopp-jateada-sou-devoto-de-sao-jorge-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_7 V caneca-de-chopp-transparente-sou-devoto-de-sao-jorge-475ml",
+    "ok": true,
+    "product_id": 385728467,
+    "handle": "caneca-de-chopp-transparente-sou-devoto-de-sao-jorge-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_7 5 caneca-de-chopp-transparente-base-trabalhada-sou-devoto-de-sao-jorge-550ml",
+    "ok": true,
+    "product_id": 385728474,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-sou-devoto-de-sao-jorge-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_9 J caneca-de-chopp-jateada-oracao-de-sao-jorge-eu-andarei-475ml",
+    "ok": true,
+    "product_id": 385728495,
+    "handle": "caneca-de-chopp-jateada-oracao-de-sao-jorge-eu-andarei-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_9 V caneca-de-chopp-transparente-oracao-de-sao-jorge-eu-andarei-475ml",
+    "ok": true,
+    "product_id": 385728485,
+    "handle": "caneca-de-chopp-transparente-oracao-de-sao-jorge-eu-andarei-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_9 5 caneca-de-chopp-transparente-base-trabalhada-oracao-de-sao-jorge-eu-andarei-550ml",
+    "ok": true,
+    "product_id": 385728494,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-oracao-de-sao-jorge-eu-andarei-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_10 J caneca-de-chopp-jateada-salve-jorge-rogai-por-nos-475ml",
+    "ok": true,
+    "product_id": 385728514,
+    "handle": "caneca-de-chopp-jateada-salve-jorge-rogai-por-nos-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_10 V caneca-de-chopp-transparente-salve-jorge-rogai-por-nos-475ml",
+    "ok": true,
+    "product_id": 385728518,
+    "handle": "caneca-de-chopp-transparente-salve-jorge-rogai-por-nos-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_10 5 caneca-de-chopp-transparente-base-trabalhada-salve-jorge-rogai-por-nos-550ml",
+    "ok": true,
+    "product_id": 385728519,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-salve-jorge-rogai-por-nos-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
