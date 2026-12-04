@@ -1,0 +1,1762 @@
+{
+ "itens": [
+  {
+   "op": "create_product",
+   "ref": "natal2_35 J caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Meu Momento Favorito Cerveja e Clima de Natal 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Meu Momento Favorito Cerveja e Clima de Natal 475ml</strong> leva o Papai Noel com a frase \"Meu momento favorito: cerveja e clima de Natal\" de um lado e, do outro, um caminhão vermelho carregado de presentes.</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada ou jateada degradê vermelho.</p>\n<p>Um presente para quem gosta de comemorar o Natal, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Meu Momento Favorito Cerveja e Clima de Natal"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com Papai Noel e caminhão de Natal. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-jateada-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/01-caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Meu Momento Favorito Cerveja e Clima de Natal 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/01f-caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Meu Momento Favorito Cerveja e Clima de Natal 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/01f2-caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Meu Momento Favorito Cerveja e Clima de Natal 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/02-caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp Jateada Meu Momento Favorito Cerveja e Clima de Natal 475ml, jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/01-caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "natal2_35 V caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Meu Momento Favorito Cerveja e Clima de Natal 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Meu Momento Favorito Cerveja e Clima de Natal 475ml</strong> leva o Papai Noel com a frase \"Meu momento favorito: cerveja e clima de Natal\" de um lado e, do outro, um caminhão vermelho carregado de presentes.</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê vermelho ou vidro degradê verde.</p>\n<p>Um presente para quem gosta de comemorar o Natal, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Meu Momento Favorito Cerveja e Clima"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com Papai Noel e caminhão de Natal. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-vidro-degrade-verde",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/01-caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Meu Momento Favorito Cerveja e Clima de Natal 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/01f-caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Meu Momento Favorito Cerveja e Clima de Natal 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/01f2-caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Meu Momento Favorito Cerveja e Clima de Natal 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/02-caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp Transparente Meu Momento Favorito Cerveja e Clima de Natal 475ml, vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/03-caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp Transparente Meu Momento Favorito Cerveja e Clima de Natal 475ml, vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml/01-caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "natal2_35 5 caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Meu Momento Favorito Cerveja e Clima de Natal 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Meu Momento Favorito Cerveja e Clima de Natal 550ml</strong> leva o Papai Noel com a frase \"Meu momento favorito: cerveja e clima de Natal\" de um lado e, do outro, um caminhão vermelho carregado de presentes.</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para quem gosta de comemorar o Natal, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Meu Momento Favorito"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com Papai Noel e caminhão de Natal. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml/01-caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Meu Momento Favorito Cerveja e Clima de Natal 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Meu Momento Favorito Cerveja e Clima de Natal 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Meu Momento Favorito Cerveja e Clima de Natal 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml/01-caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "paizao_1 J caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Caneca Exclusiva do Paizão 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Caneca Exclusiva do Paizão 475ml</strong> leva duas canecas brindando e \"Caneca exclusiva do Paizão\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada, jateada degradê azul, jateada degradê amarelo ou jateada degradê laranja.</p>\n<p>Um presente para o pai, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Caneca Exclusiva do Paizão 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com arte do Paizão com canecas brindando. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada-degrade-azul",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada-degrade-amarelo",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada Degradê Amarelo"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada-degrade-laranja",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Jateada Degradê Laranja"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml/01-caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Caneca Exclusiva do Paizão 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml/01f-caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Caneca Exclusiva do Paizão 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml/01f2-caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Caneca Exclusiva do Paizão 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml/02-caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp Jateada Caneca Exclusiva do Paizão 475ml, jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml/03-caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada-degrade-amarelo.webp",
+     "alt": "Caneca de Chopp Jateada Caneca Exclusiva do Paizão 475ml, jateada degradê amarelo, frente e verso",
+     "variant_value": "Jateada Degradê Amarelo"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml/04-caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada-degrade-laranja.webp",
+     "alt": "Caneca de Chopp Jateada Caneca Exclusiva do Paizão 475ml, jateada degradê laranja, frente e verso",
+     "variant_value": "Jateada Degradê Laranja"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml/01-caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "paizao_1 V caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Caneca Exclusiva do Paizão 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Caneca Exclusiva do Paizão 475ml</strong> leva duas canecas brindando e \"Caneca exclusiva do Paizão\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê azul, vidro degradê azul escuro ou vidro degradê laranja.</p>\n<p>Um presente para o pai, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Caneca Exclusiva do Paizão 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com arte do Paizão com canecas brindando. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-degrade-azul",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-degrade-azul-escuro",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-degrade-laranja",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Degradê Laranja"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml/01-caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Caneca Exclusiva do Paizão 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml/01f-caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Caneca Exclusiva do Paizão 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml/01f2-caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Caneca Exclusiva do Paizão 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml/02-caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp Transparente Caneca Exclusiva do Paizão 475ml, vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml/03-caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp Transparente Caneca Exclusiva do Paizão 475ml, vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml/04-caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-degrade-laranja.webp",
+     "alt": "Caneca de Chopp Transparente Caneca Exclusiva do Paizão 475ml, vidro degradê laranja, frente e verso",
+     "variant_value": "Vidro Degradê Laranja"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml/01-caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "paizao_1 5 caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Caneca Exclusiva do Paizão 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Caneca Exclusiva do Paizão 550ml</strong> leva duas canecas brindando e \"Caneca exclusiva do Paizão\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para o pai, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Caneca Exclusiva"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com arte do Paizão com canecas brindando. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml/01-caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Caneca Exclusiva do Paizão 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Caneca Exclusiva do Paizão 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Caneca Exclusiva do Paizão 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml/01-caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_01 J caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Super Pai Você É Meu Herói 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Super Pai Você É Meu Herói 475ml</strong> leva \"Super Pai\" em letras vermelhas de um lado e, do outro, a frase \"Pai, você é meu herói e minha inspiração. Te amo!\".</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada, jateada degradê vermelho ou jateada degradê azul.</p>\n<p>Um presente para o pai, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Super Pai Você É Meu Herói 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com Super Pai e frase de herói. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml-jateada-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml-jateada-degrade-azul",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml/01-caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Super Pai Você É Meu Herói 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml/01f-caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Super Pai Você É Meu Herói 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml/01f2-caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Super Pai Você É Meu Herói 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml/02-caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp Jateada Super Pai Você É Meu Herói 475ml, jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml/03-caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp Jateada Super Pai Você É Meu Herói 475ml, jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml/01-caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_01 V caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Super Pai Você É Meu Herói 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Super Pai Você É Meu Herói 475ml</strong> leva \"Super Pai\" em letras vermelhas de um lado e, do outro, a frase \"Pai, você é meu herói e minha inspiração. Te amo!\".</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê vermelho, vidro degradê azul ou vidro degradê azul escuro.</p>\n<p>Um presente para o pai, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Super Pai Você É Meu Herói 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com Super Pai e frase de herói. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-degrade-azul",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-degrade-azul-escuro",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml/01-caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Super Pai Você É Meu Herói 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml/01f-caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Super Pai Você É Meu Herói 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml/01f2-caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Super Pai Você É Meu Herói 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml/02-caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp Transparente Super Pai Você É Meu Herói 475ml, vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml/03-caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp Transparente Super Pai Você É Meu Herói 475ml, vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml/04-caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp Transparente Super Pai Você É Meu Herói 475ml, vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml/01-caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_01 5 caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Super Pai Você É Meu Herói 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Super Pai Você É Meu Herói 550ml</strong> leva \"Super Pai\" em letras vermelhas de um lado e, do outro, a frase \"Pai, você é meu herói e minha inspiração. Te amo!\".</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para o pai, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Super Pai Você"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com Super Pai e frase de herói. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml/01-caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Super Pai Você É Meu Herói 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Super Pai Você É Meu Herói 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Super Pai Você É Meu Herói 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml/01-caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_02 J caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml</strong> leva \"Feliz Dia dos Pais\" com bigode de um lado e, do outro, a frase \"Ser pai é uma honra, ser avô não tem preço\".</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada, jateada degradê azul ou jateada degradê amarelo.</p>\n<p>Um presente para o pai ou o avô, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Ser Pai É uma Honra Ser Avô Não Tem Preço"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase para pai e avô. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-jateada-degrade-azul",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-jateada-degrade-amarelo",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada Degradê Amarelo"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/01-caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/01f-caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/01f2-caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/02-caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp Jateada Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/03-caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-jateada-degrade-amarelo.webp",
+     "alt": "Caneca de Chopp Jateada Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, jateada degradê amarelo, frente e verso",
+     "variant_value": "Jateada Degradê Amarelo"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/01-caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_02 V caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml</strong> leva \"Feliz Dia dos Pais\" com bigode de um lado e, do outro, a frase \"Ser pai é uma honra, ser avô não tem preço\".</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê azul ou vidro degradê azul escuro.</p>\n<p>Um presente para o pai ou o avô, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Ser Pai É uma Honra Ser Avô Não Tem"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase para pai e avô. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-vidro-degrade-azul",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-vidro-degrade-azul-escuro",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/01-caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/01f-caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/01f2-caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/02-caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp Transparente Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/03-caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp Transparente Ser Pai É uma Honra Ser Avô Não Tem Preço 475ml, vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml/01-caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_02 5 caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Ser Pai É uma Honra Ser Avô Não Tem Preço 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Ser Pai É uma Honra Ser Avô Não Tem Preço 550ml</strong> leva \"Feliz Dia dos Pais\" com bigode de um lado e, do outro, a frase \"Ser pai é uma honra, ser avô não tem preço\".</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para o pai ou o avô, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Ser Pai É uma Honra Ser"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase para pai e avô. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml/01-caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Ser Pai É uma Honra Ser Avô Não Tem Preço 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Ser Pai É uma Honra Ser Avô Não Tem Preço 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Ser Pai É uma Honra Ser Avô Não Tem Preço 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml/01-caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_09 J caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada És um Grande Pai e um Super Avô 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada És um Grande Pai e um Super Avô 475ml</strong> leva \"Feliz Dia dos Pais\" com bigode de um lado e, do outro, a frase \"És um grande pai e um super avô\".</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada, jateada degradê azul ou jateada degradê amarelo.</p>\n<p>Um presente para o avô, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada És um Grande Pai e um Super Avô 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase para o avô. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml-jateada-degrade-azul",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml-jateada-degrade-amarelo",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada Degradê Amarelo"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml/01-caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada És um Grande Pai e um Super Avô 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml/01f-caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada És um Grande Pai e um Super Avô 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml/01f2-caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada És um Grande Pai e um Super Avô 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml/02-caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp Jateada És um Grande Pai e um Super Avô 475ml, jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml/03-caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml-jateada-degrade-amarelo.webp",
+     "alt": "Caneca de Chopp Jateada És um Grande Pai e um Super Avô 475ml, jateada degradê amarelo, frente e verso",
+     "variant_value": "Jateada Degradê Amarelo"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml/01-caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_09 V caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente És um Grande Pai e um Super Avô 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente És um Grande Pai e um Super Avô 475ml</strong> leva \"Feliz Dia dos Pais\" com bigode de um lado e, do outro, a frase \"És um grande pai e um super avô\".</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê azul ou vidro degradê azul escuro.</p>\n<p>Um presente para o avô, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente És um Grande Pai e um Super Avô 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase para o avô. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml-vidro-degrade-azul",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml-vidro-degrade-azul-escuro",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml/01-caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente És um Grande Pai e um Super Avô 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml/01f-caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente És um Grande Pai e um Super Avô 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml/01f2-caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente És um Grande Pai e um Super Avô 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml/02-caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp Transparente És um Grande Pai e um Super Avô 475ml, vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml/03-caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp Transparente És um Grande Pai e um Super Avô 475ml, vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml/01-caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_09 5 caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada És um Grande Pai e um Super Avô 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada És um Grande Pai e um Super Avô 550ml</strong> leva \"Feliz Dia dos Pais\" com bigode de um lado e, do outro, a frase \"És um grande pai e um super avô\".</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para o avô, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada És um Grande Pai"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase para o avô. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml/01-caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada És um Grande Pai e um Super Avô 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada És um Grande Pai e um Super Avô 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada És um Grande Pai e um Super Avô 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml/01-caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_10 J caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Pai de Primeira Viagem 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Pai de Primeira Viagem 475ml</strong> leva \"Feliz Dia dos Pais\" com bigode de um lado e, do outro, \"Pai de primeira viagem\" com mala.</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada, jateada degradê azul ou jateada degradê amarelo.</p>\n<p>Um presente para o pai de primeira viagem, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Pai de Primeira Viagem 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com pai de primeira viagem. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml-jateada-degrade-azul",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml-jateada-degrade-amarelo",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada Degradê Amarelo"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml/01-caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Pai de Primeira Viagem 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml/01f-caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Pai de Primeira Viagem 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml/01f2-caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Pai de Primeira Viagem 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml/02-caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp Jateada Pai de Primeira Viagem 475ml, jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml/03-caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml-jateada-degrade-amarelo.webp",
+     "alt": "Caneca de Chopp Jateada Pai de Primeira Viagem 475ml, jateada degradê amarelo, frente e verso",
+     "variant_value": "Jateada Degradê Amarelo"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml/01-caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_10 V caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Pai de Primeira Viagem 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Pai de Primeira Viagem 475ml</strong> leva \"Feliz Dia dos Pais\" com bigode de um lado e, do outro, \"Pai de primeira viagem\" com mala.</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê azul ou vidro degradê azul escuro.</p>\n<p>Um presente para o pai de primeira viagem, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Pai de Primeira Viagem 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com pai de primeira viagem. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml-vidro-degrade-azul",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml-vidro-degrade-azul-escuro",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml/01-caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Pai de Primeira Viagem 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml/01f-caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Pai de Primeira Viagem 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml/01f2-caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Pai de Primeira Viagem 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml/02-caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp Transparente Pai de Primeira Viagem 475ml, vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml/03-caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp Transparente Pai de Primeira Viagem 475ml, vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml/01-caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk08_10 5 caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Pai de Primeira Viagem 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Pai de Primeira Viagem 550ml</strong> leva \"Feliz Dia dos Pais\" com bigode de um lado e, do outro, \"Pai de primeira viagem\" com mala.</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para o pai de primeira viagem, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia dos Pais</li>\n<li>Aniversário do pai ou do avô</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de presente com cerveja artesanal</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Pai de Primeira Viagem"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com pai de primeira viagem. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, dia dos pais, presente para pai, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081779,
+     42081825
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml/01-caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Pai de Primeira Viagem 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Pai de Primeira Viagem 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Pai de Primeira Viagem 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml/01-caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml-base-trabalhada.webp"
+  }
+ ],
+ "paralelo": 3
+}
