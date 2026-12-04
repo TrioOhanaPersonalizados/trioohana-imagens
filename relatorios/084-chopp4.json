@@ -1,0 +1,200 @@
+[
+  {
+    "op": "create_product",
+    "ref": "pk12_11 J caneca-de-chopp-jateada-para-nos-todo-o-amor-do-mundo-cupido-475ml",
+    "ok": true,
+    "product_id": 385723549,
+    "handle": "caneca-de-chopp-jateada-para-nos-todo-o-amor-do-mundo-cupido-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_11 V caneca-de-chopp-transparente-para-nos-todo-o-amor-do-mundo-cupido-475ml",
+    "ok": true,
+    "product_id": 385723548,
+    "handle": "caneca-de-chopp-transparente-para-nos-todo-o-amor-do-mundo-cupido-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_11 5 caneca-de-chopp-transparente-base-trabalhada-para-nos-todo-o-amor-do-mundo-cupido-550ml",
+    "ok": true,
+    "product_id": 385723550,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-para-nos-todo-o-amor-do-mundo-cupido-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_02 J caneca-de-chopp-jateada-para-cada-passe-errado-da-selecao-um-gole-475ml",
+    "ok": true,
+    "product_id": 385723564,
+    "handle": "caneca-de-chopp-jateada-para-cada-passe-errado-da-selecao-um-gole-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_02 V caneca-de-chopp-transparente-para-cada-passe-errado-da-selecao-um-gole-475ml",
+    "ok": true,
+    "product_id": 385723570,
+    "handle": "caneca-de-chopp-transparente-para-cada-passe-errado-da-selecao-um-gole-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_02 5 caneca-de-chopp-transparente-base-trabalhada-para-cada-passe-errado-da-selecao-um-gole-550ml",
+    "ok": true,
+    "product_id": 385723572,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-para-cada-passe-errado-da-selecao-um-gole-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_03 J caneca-de-chopp-jateada-a-unica-escalacao-que-nao-decepciona-475ml",
+    "ok": true,
+    "product_id": 385723583,
+    "handle": "caneca-de-chopp-jateada-a-unica-escalacao-que-nao-decepciona-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_03 V caneca-de-chopp-transparente-a-unica-escalacao-que-nao-decepciona-475ml",
+    "ok": true,
+    "product_id": 385723584,
+    "handle": "caneca-de-chopp-transparente-a-unica-escalacao-que-nao-decepciona-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_03 5 caneca-de-chopp-transparente-base-trabalhada-a-unica-escalacao-que-nao-decepciona-550ml",
+    "ok": true,
+    "product_id": 385723597,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-a-unica-escalacao-que-nao-decepciona-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_05 J caneca-de-chopp-jateada-o-brasil-pode-ate-perder-a-posse-de-bola-475ml",
+    "ok": true,
+    "product_id": 385723613,
+    "handle": "caneca-de-chopp-jateada-o-brasil-pode-ate-perder-a-posse-de-bola-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_05 V caneca-de-chopp-transparente-o-brasil-pode-ate-perder-a-posse-de-bola-475ml",
+    "ok": true,
+    "product_id": 385723615,
+    "handle": "caneca-de-chopp-transparente-o-brasil-pode-ate-perder-a-posse-de-bola-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_05 5 caneca-de-chopp-transparente-base-trabalhada-o-brasil-pode-ate-perder-a-posse-de-bola-550ml",
+    "ok": true,
+    "product_id": 385723616,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-o-brasil-pode-ate-perder-a-posse-de-bola-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_07 J caneca-de-chopp-jateada-apoiando-o-brasil-desde-o-primeiro-gole-475ml",
+    "ok": true,
+    "product_id": 385723636,
+    "handle": "caneca-de-chopp-jateada-apoiando-o-brasil-desde-o-primeiro-gole-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_07 V caneca-de-chopp-transparente-apoiando-o-brasil-desde-o-primeiro-gole-475ml",
+    "ok": true,
+    "product_id": 385723669,
+    "handle": "caneca-de-chopp-transparente-apoiando-o-brasil-desde-o-primeiro-gole-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_07 5 caneca-de-chopp-transparente-base-trabalhada-apoiando-o-brasil-desde-o-primeiro-gole-550ml",
+    "ok": true,
+    "product_id": 385723660,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-apoiando-o-brasil-desde-o-primeiro-gole-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_08 J caneca-de-chopp-jateada-convocacao-oficial-esperanca-resenha-e-chopp-475ml",
+    "ok": true,
+    "product_id": 385723679,
+    "handle": "caneca-de-chopp-jateada-convocacao-oficial-esperanca-resenha-e-chopp-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_08 V caneca-de-chopp-transparente-convocacao-oficial-esperanca-resenha-e-chopp-475ml",
+    "ok": true,
+    "product_id": 385723705,
+    "handle": "caneca-de-chopp-transparente-convocacao-oficial-esperanca-resenha-e-chopp-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_08 5 caneca-de-chopp-transparente-base-trabalhada-convocacao-oficial-esperanca-resenha-e-chopp-550ml",
+    "ok": true,
+    "product_id": 385723708,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-convocacao-oficial-esperanca-resenha-e-chopp-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
