@@ -1,0 +1,200 @@
+[
+  {
+    "op": "create_product",
+    "ref": "pk08_11 J caneca-de-chopp-jateada-pai-atipico-475ml",
+    "ok": true,
+    "product_id": 385722611,
+    "handle": "caneca-de-chopp-jateada-pai-atipico-475ml",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_11 V caneca-de-chopp-transparente-pai-atipico-475ml",
+    "ok": true,
+    "product_id": 385722613,
+    "handle": "caneca-de-chopp-transparente-pai-atipico-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_11 5 caneca-de-chopp-transparente-base-trabalhada-pai-atipico-550ml",
+    "ok": true,
+    "product_id": 385722612,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-pai-atipico-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_01 J caneca-de-chopp-jateada-voce-e-o-amor-da-minha-vida-475ml",
+    "ok": true,
+    "product_id": 385722629,
+    "handle": "caneca-de-chopp-jateada-voce-e-o-amor-da-minha-vida-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_01 V caneca-de-chopp-transparente-voce-e-o-amor-da-minha-vida-475ml",
+    "ok": true,
+    "product_id": 385722638,
+    "handle": "caneca-de-chopp-transparente-voce-e-o-amor-da-minha-vida-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_01 5 caneca-de-chopp-transparente-base-trabalhada-voce-e-o-amor-da-minha-vida-550ml",
+    "ok": true,
+    "product_id": 385722639,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-voce-e-o-amor-da-minha-vida-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_03 J caneca-de-chopp-jateada-voce-mudou-a-minha-vida-475ml",
+    "ok": true,
+    "product_id": 385722650,
+    "handle": "caneca-de-chopp-jateada-voce-mudou-a-minha-vida-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_03 V caneca-de-chopp-transparente-voce-mudou-a-minha-vida-475ml",
+    "ok": true,
+    "product_id": 385722651,
+    "handle": "caneca-de-chopp-transparente-voce-mudou-a-minha-vida-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_03 5 caneca-de-chopp-transparente-base-trabalhada-voce-mudou-a-minha-vida-550ml",
+    "ok": true,
+    "product_id": 385722666,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-voce-mudou-a-minha-vida-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_05 J caneca-de-chopp-jateada-para-nos-todo-o-amor-do-mundo-475ml",
+    "ok": true,
+    "product_id": 385722677,
+    "handle": "caneca-de-chopp-jateada-para-nos-todo-o-amor-do-mundo-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_05 V caneca-de-chopp-transparente-para-nos-todo-o-amor-do-mundo-475ml",
+    "ok": true,
+    "product_id": 385722706,
+    "handle": "caneca-de-chopp-transparente-para-nos-todo-o-amor-do-mundo-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_05 5 caneca-de-chopp-transparente-base-trabalhada-para-nos-todo-o-amor-do-mundo-550ml",
+    "ok": true,
+    "product_id": 385722707,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-para-nos-todo-o-amor-do-mundo-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_07 J caneca-de-chopp-jateada-voce-me-faz-tao-bem-475ml",
+    "ok": true,
+    "product_id": 385722720,
+    "handle": "caneca-de-chopp-jateada-voce-me-faz-tao-bem-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_07 V caneca-de-chopp-transparente-voce-me-faz-tao-bem-475ml",
+    "ok": true,
+    "product_id": 385722723,
+    "handle": "caneca-de-chopp-transparente-voce-me-faz-tao-bem-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_07 5 caneca-de-chopp-transparente-base-trabalhada-voce-me-faz-tao-bem-550ml",
+    "ok": true,
+    "product_id": 385722766,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-voce-me-faz-tao-bem-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_09 J caneca-de-chopp-jateada-eu-te-amo-juntos-e-meu-jeito-favorito-de-viver-475ml",
+    "ok": true,
+    "product_id": 385722775,
+    "handle": "caneca-de-chopp-jateada-eu-te-amo-juntos-e-meu-jeito-favorito-de-viver-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_09 V caneca-de-chopp-transparente-eu-te-amo-juntos-e-meu-jeito-favorito-de-viver-475ml",
+    "ok": true,
+    "product_id": 385722788,
+    "handle": "caneca-de-chopp-transparente-eu-te-amo-juntos-e-meu-jeito-favorito-de-viver-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk12_09 5 caneca-de-chopp-transparente-base-trabalhada-eu-te-amo-juntos-e-meu-jeito-favorito-de-viver-550ml",
+    "ok": true,
+    "product_id": 385722790,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-eu-te-amo-juntos-e-meu-jeito-favorito-de-viver-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
