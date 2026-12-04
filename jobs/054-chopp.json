@@ -1,0 +1,3300 @@
+{
+ "itens": [
+  {
+   "op": "create_product",
+   "ref": "p48_10 caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace Seu Lar"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace Seu Lar</strong> leva para o chopp de fim de ano a arte que tem efeito 3D: o personagem parece sair de um papel rasgado, e a frase vem em letras vermelhas e douradas. De um lado, a Mamãe Noel de óculos e touca acenando, saindo do papel rasgado. Do outro, a frase Que a paz do Natal abrace seu lar.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para a mãe, a avó, a sogra ou quem recebe todo mundo em casa, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com Mamãe Noel acenando saindo do papel e frase dourada. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, mamãe noel, lar, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar/01-caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace Seu Lar, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar/01f-caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace Seu Lar, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar/01f2-caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace Seu Lar, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar/02-caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace Seu Lar, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar/03-caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-jateada.webp",
+     "alt": "Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace Seu Lar, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar/04-caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-transparente.webp",
+     "alt": "Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace Seu Lar, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar/05-caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal 3D Mamãe Noel Que a Paz do Natal Abrace Seu Lar, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar/01-caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p53_01 caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Dourado Coelhinho Então É Natal"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Dourado Coelhinho Então É Natal</strong> leva para o chopp de fim de ano a arte que tem pintura de traço clássico, contorno de glitter dourado e letras douradas em 3D, com padrão natalino na parte de baixo. De um lado, um coelhinho de orelhas caídas, gorro e laço de azevinho. Do outro, a frase Então é Natal em letras douradas sobre xadrez vermelho e verde.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem ama coelhos, a afilhada ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Dourado Coelhinho Então É Natal"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com coelhinho de gorro, glitter dourado e xadrez vermelho e verde. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, coelho, então é natal, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal/01-caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coelhinho Então É Natal, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal/01f-caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coelhinho Então É Natal, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal/01f2-caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coelhinho Então É Natal, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal/02-caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coelhinho Então É Natal, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal/03-caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coelhinho Então É Natal, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal/04-caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coelhinho Então É Natal, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal/05-caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coelhinho Então É Natal, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal/01-caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p53_02 caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente</strong> leva para o chopp de fim de ano a arte que tem pintura de traço clássico, contorno de glitter dourado e letras douradas em 3D, com padrão natalino na parte de baixo. De um lado, uma reninha de nariz vermelho com flor de bico-de-papagaio e sininho. Do outro, a frase O maior presente é estar presente em letras douradas sobre listras.</p>\n<p>Você escolhe o modelo da caneca nesta página: vidro degradê verde, jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para os pais, os avós ou quem você quer perto neste Natal, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com reninha de nariz vermelho, glitter dourado e listras vermelhas e verdes. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, rena, estar presente, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-vidro-degrade-verde",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-jateada-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-vidro-degrade-vermelho",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-jateada",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-transparente",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-transparente-550ml",
+      "position": 6,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente/01-caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente, caneca vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente/01f-caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente/01f2-caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente/02-caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente/03-caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente/04-caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente/05-caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente/06-caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Rena O Maior Presente É Estar Presente, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente/01-caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente-vidro-degrade-verde.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p53_03 caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Dourado Pinguim O Natal Mora nos Pequenos Encantos"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Dourado Pinguim O Natal Mora nos Pequenos Encantos</strong> leva para o chopp de fim de ano a arte que tem pintura de traço clássico, contorno de glitter dourado e letras douradas em 3D, com padrão natalino na parte de baixo. De um lado, um pinguim de gorro e cachecol listrado. Do outro, a frase O Natal mora nos pequenos encantos em letras douradas sobre losangos.</p>\n<p>Você escolhe o modelo da caneca nesta página: vidro degradê verde, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para a professora, a amiga ou o amigo secreto que repara nos detalhes, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Dourado Pinguim O Natal Mora nos Pequenos"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com pinguim de gorro, glitter dourado e losangos vermelhos e verdes. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, pinguim, pequenos encantos, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-vidro-degrade-verde",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-jateada",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-transparente",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-transparente-550ml",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos/01-caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Pinguim O Natal Mora nos Pequenos Encantos, caneca vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos/01f-caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Pinguim O Natal Mora nos Pequenos Encantos, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos/01f2-caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Pinguim O Natal Mora nos Pequenos Encantos, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos/02-caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Pinguim O Natal Mora nos Pequenos Encantos, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos/03-caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Pinguim O Natal Mora nos Pequenos Encantos, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos/04-caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Pinguim O Natal Mora nos Pequenos Encantos, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos/01-caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos-vidro-degrade-verde.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p53_04 caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Dourado Ursinho Natal É Recomeço"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Dourado Ursinho Natal É Recomeço</strong> leva para o chopp de fim de ano a arte que tem pintura de traço clássico, contorno de glitter dourado e letras douradas em 3D, com padrão natalino na parte de baixo. De um lado, um ursinho de gorro e cachecol verde listrado. Do outro, a frase Natal é recomeço em letras douradas sobre ramos de pinheiro e azevinho.</p>\n<p>Você escolhe o modelo da caneca nesta página: vidro degradê verde, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem está recomeçando, um amigo que precisa de força ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Dourado Ursinho Natal É Recomeço"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com ursinho de gorro e cachecol verde, glitter dourado e ramos de azevinho. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, ursinho, recomeço, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-vidro-degrade-verde",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-jateada",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-transparente",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-transparente-550ml",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco/01-caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Ursinho Natal É Recomeço, caneca vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco/01f-caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Ursinho Natal É Recomeço, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco/01f2-caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Ursinho Natal É Recomeço, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco/02-caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Ursinho Natal É Recomeço, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco/03-caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Ursinho Natal É Recomeço, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco/04-caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Ursinho Natal É Recomeço, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco/01-caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco-vidro-degrade-verde.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p53_05 caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Dourado Raposinha Tempo de Celebrar Amar e Agradecer"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Dourado Raposinha Tempo de Celebrar Amar e Agradecer</strong> leva para o chopp de fim de ano a arte que tem pintura de traço clássico, contorno de glitter dourado e letras douradas em 3D, com padrão natalino na parte de baixo. De um lado, uma raposinha laranja de gorro e cachecol verde de tricô. Do outro, a frase Tempo de celebrar, amar e agradecer em letras douradas sobre xadrez.</p>\n<p>Você escolhe o modelo da caneca nesta página: vidro degradê verde, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para a amiga, a irmã, a colega de trabalho ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Dourado Raposinha Tempo de Celebrar Amar"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com raposinha de gorro e cachecol verde, glitter dourado e xadrez. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, raposa, gratidão, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-vidro-degrade-verde",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-jateada",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-transparente",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-transparente-550ml",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer/01-caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Raposinha Tempo de Celebrar Amar e Agradecer, caneca vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer/01f-caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Raposinha Tempo de Celebrar Amar e Agradecer, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer/01f2-caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Raposinha Tempo de Celebrar Amar e Agradecer, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer/02-caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Raposinha Tempo de Celebrar Amar e Agradecer, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer/03-caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Raposinha Tempo de Celebrar Amar e Agradecer, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer/04-caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Raposinha Tempo de Celebrar Amar e Agradecer, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer/01-caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer-vidro-degrade-verde.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p53_06 caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto de Paz"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto de Paz</strong> leva para o chopp de fim de ano a arte que tem pintura de traço clássico, contorno de glitter dourado e letras douradas em 3D, com padrão natalino na parte de baixo. De um lado, um guaxinim sorridente abraçado a uma bengala doce, com cachecol listrado. Do outro, a frase Te desejo um Natal repleto de paz em letras douradas sobre losangos.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para o colega divertido, o primo ou o amigo secreto que gosta de bicho diferente, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com guaxinim com bengala doce, glitter dourado e losangos. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, guaxinim, natal de paz, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz/01-caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto de Paz, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz/01f-caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto de Paz, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz/01f2-caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto de Paz, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz/02-caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto de Paz, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz/03-caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto de Paz, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz/04-caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto de Paz, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz/05-caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Guaxinim Te Desejo um Natal Repleto de Paz, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz/01-caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p53_07 caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal</strong> leva para o chopp de fim de ano a arte que tem pintura de traço clássico, contorno de glitter dourado e letras douradas em 3D, com padrão natalino na parte de baixo. De um lado, um coala de gorro abraçado a uma árvore de Natal toda enfeitada. Do outro, a frase Gratidão, amor e um Feliz Natal em letras douradas sobre xadrez vermelho.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para a família, os amigos do trabalho ou quem você quer agradecer, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com coala abraçado à árvore de Natal, glitter dourado e xadrez vermelho. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, coala, gratidão, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal/01-caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal/01f-caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal/01f2-caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal/02-caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal/03-caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal/04-caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal/05-caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coala Gratidão Amor e um Feliz Natal, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal/01-caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p53_08 caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal</strong> leva para o chopp de fim de ano a arte que tem pintura de traço clássico, contorno de glitter dourado e letras douradas em 3D, com padrão natalino na parte de baixo. De um lado, uma coruja de olhos grandes, gorro e cachecol vermelho de flocos dourados. Do outro, a frase Acredite na magia do Natal em letras douradas sobre ramos e sinos.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para a criança, a afilhada ou quem ainda acredita no Papai Noel, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com coruja de gorro e cachecol vermelho, glitter dourado e sinos. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, coruja, magia do natal, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal/01-caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal/01f-caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal/01f2-caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal/02-caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal/03-caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal/04-caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal/05-caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Dourado Coruja Acredite na Magia do Natal, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal/01-caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p22_01 caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel</strong> leva para o chopp de fim de ano a arte que tem ilustração espelhada: o mesmo desenho aparece dos dois lados, um de frente para o outro. De um lado, o Papai Noel clássico, de barba branca cacheada, cercado de flores de papel vermelhas. Do outro, o mesmo desenho espelhado, para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para o avô, o pai ou quem ama o Natal tradicional, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com Papai Noel clássico de barba branca entre flores vermelhas e creme em relevo. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, papai noel, natal clássico, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel/01-caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel/01f-caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel/01f2-caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel/02-caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel/03-caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel/04-caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel/05-caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Papai Noel Clássico com Flores de Papel, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel/01-caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p22_02 caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve</strong> leva para o chopp de fim de ano a arte que tem ilustração espelhada: o mesmo desenho aparece dos dois lados, um de frente para o outro. De um lado, um gatinho laranja de gorro de Papai Noel, com rosas e frutinhas vermelhas. Do outro, o mesmo desenho espelhado, para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: vidro degradê azul escuro, jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem ama gatos, a amiga dos bichos ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com gatinho laranja de gorro de Papai Noel, rosas vermelhas e flocos de neve. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, caneca de gato, gatinho, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-vidro-degrade-azul-escuro",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-jateada-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-vidro-degrade-vermelho",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-jateada",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-transparente",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-transparente-550ml",
+      "position": 6,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve/01-caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve, caneca vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve/01f-caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve/01f2-caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve/02-caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve/03-caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve/04-caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve/05-caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve/06-caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Gatinho de Gorro com Rosas e Neve, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve/01-caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve-vidro-degrade-azul-escuro.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p22_03 caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Casinha de Biscoito e Doces"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Casinha de Biscoito e Doces</strong> leva para o chopp de fim de ano a arte que tem ilustração espelhada: o mesmo desenho aparece dos dois lados, um de frente para o outro. De um lado, uma casinha de biscoito de gengibre com glacê, ao lado de um bonequinho de gengibre e de um cone listrado. Do outro, o mesmo desenho espelhado, para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê azul, vidro degradê azul, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para a criançada, a amiga que ama confeitaria ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Casinha de Biscoito e Doces"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com casinha de biscoito de gengibre, bonequinho de gengibre e doces em quilling. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, casinha de biscoito, biscoito de gengibre, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-jateada-degrade-azul",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-vidro-degrade-azul",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces/01-caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp de Natal Casinha de Biscoito e Doces, caneca jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces/01f-caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp de Natal Casinha de Biscoito e Doces, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces/01f2-caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp de Natal Casinha de Biscoito e Doces, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces/02-caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp de Natal Casinha de Biscoito e Doces, caneca vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces/03-caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Casinha de Biscoito e Doces, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces/04-caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Casinha de Biscoito e Doces, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces/05-caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Casinha de Biscoito e Doces, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces/01-caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces-jateada-degrade-azul.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p22_04 caneca-de-chopp-de-natal-trem-de-natal-na-neve",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Trem de Natal na Neve"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Trem de Natal na Neve</strong> leva para o chopp de fim de ano a arte que tem ilustração espelhada: o mesmo desenho aparece dos dois lados, um de frente para o outro. De um lado, uma locomotiva vermelha antiga soltando fumaça entre pinheiros com neve. Do outro, o mesmo desenho espelhado, para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para o pai, o avô, quem ama trens ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-trem-de-natal-na-neve"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Trem de Natal na Neve"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com locomotiva vermelha antiga na floresta nevada. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, trem de natal, locomotiva, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-trem-de-natal-na-neve-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-trem-de-natal-na-neve-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-trem-de-natal-na-neve-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-trem-de-natal-na-neve-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-trem-de-natal-na-neve-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-trem-de-natal-na-neve/01-caneca-de-chopp-de-natal-trem-de-natal-na-neve-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Trem de Natal na Neve, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-trem-de-natal-na-neve/01f-caneca-de-chopp-de-natal-trem-de-natal-na-neve-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Trem de Natal na Neve, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-trem-de-natal-na-neve/01f2-caneca-de-chopp-de-natal-trem-de-natal-na-neve-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Trem de Natal na Neve, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-trem-de-natal-na-neve/02-caneca-de-chopp-de-natal-trem-de-natal-na-neve-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Trem de Natal na Neve, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-trem-de-natal-na-neve/03-caneca-de-chopp-de-natal-trem-de-natal-na-neve-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Trem de Natal na Neve, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-trem-de-natal-na-neve/04-caneca-de-chopp-de-natal-trem-de-natal-na-neve-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Trem de Natal na Neve, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-trem-de-natal-na-neve/05-caneca-de-chopp-de-natal-trem-de-natal-na-neve-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Trem de Natal na Neve, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-trem-de-natal-na-neve/01-caneca-de-chopp-de-natal-trem-de-natal-na-neve-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "cap_01 caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo</strong> leva para o chopp de fim de ano a arte que tem uma capivara de gorro de Papai Noel, desenhada em lápis de cor, e uma frase engraçada sobre a ceia. De um lado, a frase Natal com uva-passa? Eu passo!, com uma capivara de gorro recusando uma tigela de uva-passa. Do outro, a mesma capivara e a mesma frase, de frente para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: vidro degradê verde, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem odeia uva-passa (todo mundo conhece um), o amigo secreto do trabalho ou a família, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo"
+    },
+    "seo_description": {
+     "pt": "Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, capivara, caneca engraçada, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-vidro-degrade-verde",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-jateada",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-transparente",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-transparente-550ml",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo/01-caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo, caneca vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo/01f-caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo/01f2-caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo/02-caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo/03-caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo/04-caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Natal com Uva-Passa Eu Passo, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo/01-caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo-vidro-degrade-verde.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "cap_02 caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro</strong> leva para o chopp de fim de ano a arte que tem uma capivara de gorro de Papai Noel, desenhada em lápis de cor, e uma frase engraçada sobre a ceia. De um lado, a frase No Natal, a dieta fica pra janeiro!, com uma capivara de gorro comendo panetone com gosto. Do outro, a mesma capivara e a mesma frase, de frente para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: vidro degradê verde, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem vive de dieta (menos em dezembro), a amiga da academia ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro"
+    },
+    "seo_description": {
+     "pt": "Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, capivara, caneca engraçada, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-vidro-degrade-verde",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-jateada",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-transparente",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-transparente-550ml",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro/01-caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro, caneca vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro/01f-caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro/01f2-caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro/02-caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro/03-caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro/04-caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Capivara No Natal a Dieta Fica pra Janeiro, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro/01-caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro-vidro-degrade-verde.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "cap_03 caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa</strong> leva para o chopp de fim de ano a arte que tem uma capivara de gorro de Papai Noel, desenhada em lápis de cor, e uma frase engraçada sobre a ceia. De um lado, a frase Cadê o arroz sem uva-passa?, com uma capivara de gorro procurando uva-passa no arroz com uma lupa. Do outro, a mesma capivara e a mesma frase, de frente para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem separa a uva-passa do arroz, o tio do pavê ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa"
+    },
+    "seo_description": {
+     "pt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, capivara, caneca engraçada, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa/01-caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa/01f-caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa/01f2-caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa/02-caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa/03-caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa/04-caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa/05-caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Cadê o Arroz sem Uva-Passa, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa/01-caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "cap_04 caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome</strong> leva para o chopp de fim de ano a arte que tem uma capivara de gorro de Papai Noel, desenhada em lápis de cor, e uma frase engraçada sobre a ceia. De um lado, a frase Meu espírito natalino vem com fome!, com uma capivara de gorro de garfo e faca diante da ceia. Do outro, a mesma capivara e a mesma frase, de frente para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem só pensa na ceia, o comilão da família ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome"
+    },
+    "seo_description": {
+     "pt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, capivara, caneca engraçada, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome/01-caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome/01f-caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome/01f2-caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome/02-caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome/03-caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome/04-caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome/05-caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Meu Espírito Natalino Vem com Fome, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome/01-caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "cap_09 caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos</strong> leva para o chopp de fim de ano a arte que tem uma capivara de gorro de Papai Noel, desenhada em lápis de cor, e uma frase engraçada sobre a ceia. De um lado, a frase Papai Noel, eu me comportei. Mais ou menos!, com uma capivara de gorro abraçada a um presente. Do outro, a mesma capivara e a mesma frase, de frente para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para o irmão arteiro, a amiga sincera ou o amigo secreto do trabalho, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou"
+    },
+    "seo_description": {
+     "pt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, capivara, caneca engraçada, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos/01-caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos/01f-caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos/01f2-caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos/02-caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos/03-caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos/04-caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos/05-caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Papai Noel Eu Me Comportei Mais ou Menos, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos/01-caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "cap_11 caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim</strong> leva para o chopp de fim de ano a arte que tem uma capivara de gorro de Papai Noel, desenhada em lápis de cor, e uma frase engraçada sobre a ceia. De um lado, a frase Uva-passa na comida? Só se for longe de mim!, com uma capivara de gorro assustada com a uva-passa no arroz. Do outro, a mesma capivara e a mesma frase, de frente para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem não suporta uva-passa, a família da ceia ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe"
+    },
+    "seo_description": {
+     "pt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, capivara, caneca engraçada, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim/01-caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim/01f-caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim/01f2-caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim/02-caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim/03-caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim/04-caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim/05-caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Uva-Passa na Comida Só Se For Longe de Mim, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim/01-caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "cap_12 caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração</strong> leva para o chopp de fim de ano a arte que tem uma capivara de gorro de Papai Noel, desenhada em lápis de cor, e uma frase engraçada sobre a ceia. De um lado, a frase Rabanada na mão, felicidade no coração!, com uma capivara de gorro de cachecol comendo rabanada. Do outro, a mesma capivara e a mesma frase, de frente para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: vidro degradê verde, jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem ama rabanada, a avó que faz a melhor da família ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade"
+    },
+    "seo_description": {
+     "pt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, capivara, caneca engraçada, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-vidro-degrade-verde",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-jateada-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-vidro-degrade-vermelho",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-jateada",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-transparente",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-transparente-550ml",
+      "position": 6,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao/01-caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração, caneca vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao/01f-caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao/01f2-caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao/02-caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao/03-caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao/04-caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao/05-caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao/06-caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Capivara Rabanada na Mão Felicidade no Coração, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao/01-caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao-vidro-degrade-verde.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "cap_08 caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua</strong> leva para o chopp de fim de ano a arte que tem uma capivara de gorro de Papai Noel, desenhada em lápis de cor, e uma frase engraçada sobre a ceia. De um lado, a frase A ceia acaba, mas a marmita continua!, com uma capivara de gorro guardando as sobras da ceia em potes. Do outro, a mesma capivara e a mesma frase, de frente para quem segura a caneca com a outra mão.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para quem leva marmita da ceia, a tia que distribui potinhos ou o amigo secreto, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua"
+    },
+    "seo_description": {
+     "pt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, capivara, caneca engraçada, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua/01-caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua/01f-caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua/01f2-caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua/02-caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua/03-caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua/04-caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua/05-caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Capivara A Ceia Acaba mas a Marmita Continua, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua/01-caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua-jateada-degrade-vermelho.webp"
+  }
+ ],
+ "paralelo": 2
+}
