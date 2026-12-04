@@ -180,6 +180,22 @@ def op_padrao_variantes(it):
     return {"ok": True, "variacoes": n, "exemplo": {k: v.get(k) for k in ("cost", "weight", "width", "mpn", "age_group", "gender", "sku", "image_id")}}
 
 
+
+def op_drop_variant(it):
+    """Apaga a variação com o valor indicado (e a foto vinculada só a ela). Opcional: PUT no produto antes."""
+    pid = it["product_id"]
+    if it.get("product"): api("PUT", f"/products/{pid}", it["product"])
+    p = api("GET", f"/products/{pid}")
+    alvo = [v for v in p["variants"] if (v.get("values") or [{}])[0].get("pt") == it["value"]]
+    outras = {v.get("image_id") for v in p["variants"] if v not in alvo}
+    for v in alvo:
+        api("DELETE", f"/products/{pid}/variants/{v['id']}")
+        if v.get("image_id") and v["image_id"] not in outras:
+            api("DELETE", f"/products/{pid}/images/{v['image_id']}")
+    q = api("GET", f"/products/{pid}")
+    return {"ok": len(alvo) == 1, "apagadas": len(alvo), "variacoes": len(q["variants"]), "imagens": len(q["images"]),
+            "valores": [(v.get("values") or [{}])[0].get("pt") for v in q["variants"]]}
+
 def op_probe_alt(it):
     """Envia uma foto temporária em cada formato de alt, lê o que gravou e apaga."""
     pid = it["product_id"]; res = {}
@@ -205,7 +221,34 @@ def op_probe_alt(it):
     return {"ok": True, "resultado": res}
 
 
-OPS = {"padrao_variantes": op_padrao_variantes, "dump": op_dump, "update": op_update, "probe_alt": op_probe_alt, "replace_images": op_replace_images, "check": op_check, "set_alts": op_set_alts, "link_variants": op_link_variants, "create_product": op_create_product}
+def op_values(it):
+    p = api("GET", f"/products/{it['product_id']}")
+    return {"ok": True, "product_id": it["product_id"], "valores": [(v.get("values") or [{}])[0].get("pt") for v in p["variants"]],
+            "imagens": len(p["images"]), "handle": p["handle"].get("pt")}
+
+
+def op_rebuild(it):
+    """Reaproveita um produto existente: PUT nos dados do produto, apaga as variações cujo valor não está em keep,
+    troca todas as fotos (com vínculo por variação) e aplica preço/custo/sku das variações mantidas."""
+    pid = it["product_id"]
+    p = api("GET", f"/products/{pid}")
+    keep = set(it["keep"])
+    for v in p["variants"]:
+        if (v.get("values") or [{}])[0].get("pt") not in keep:
+            api("DELETE", f"/products/{pid}/variants/{v['id']}")
+    api("PUT", f"/products/{pid}", it["product"])
+    q = api("GET", f"/products/{pid}")
+    dados = it.get("variant_data", {})
+    for v in q["variants"]:
+        val = (v.get("values") or [{}])[0].get("pt")
+        if val in dados: api("PUT", f"/products/{pid}/variants/{v['id']}", dados[val])
+    r = op_replace_images({"product_id": pid, "images": it["images"], "principal": it.get("principal")})
+    c = api("GET", f"/products/{pid}")
+    vals = sorted((v.get("values") or [{}])[0].get("pt") for v in c["variants"])
+    return {"ok": vals == sorted(keep) and len(c["images"]) == len(it["images"]), "product_id": pid, "handle": c["handle"].get("pt"),
+            "valores": vals, "imagens": len(c["images"]), "variacoes_vinculadas": r["variacoes_vinculadas"], "published": c["published"]}
+
+OPS = {"values": op_values, "rebuild": op_rebuild, "drop_variant": op_drop_variant, "padrao_variantes": op_padrao_variantes, "dump": op_dump, "update": op_update, "probe_alt": op_probe_alt, "replace_images": op_replace_images, "check": op_check, "set_alts": op_set_alts, "link_variants": op_link_variants, "create_product": op_create_product}
 
 
 def main(job_path):
