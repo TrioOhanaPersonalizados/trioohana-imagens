@@ -1,0 +1,101 @@
+[
+  {
+    "op": "create_product",
+    "ref": "chopp6_2 J caneca-de-chopp-jateada-se-hoje-sou-forte-com-foto-475ml",
+    "ok": true,
+    "product_id": 385719948,
+    "handle": "caneca-de-chopp-jateada-se-hoje-sou-forte-com-foto-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_2 V caneca-de-chopp-transparente-se-hoje-sou-forte-com-foto-475ml",
+    "ok": true,
+    "product_id": 385719949,
+    "handle": "caneca-de-chopp-transparente-se-hoje-sou-forte-com-foto-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_2 5 caneca-de-chopp-transparente-base-trabalhada-se-hoje-sou-forte-com-foto-550ml",
+    "ok": true,
+    "product_id": 385719951,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-se-hoje-sou-forte-com-foto-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_01 J caneca-de-chopp-jateada-nao-garanto-o-hexa-mas-garanto-o-chopp-gelado-475ml",
+    "ok": true,
+    "product_id": 385719972,
+    "handle": "caneca-de-chopp-jateada-nao-garanto-o-hexa-mas-garanto-o-chopp-gelado-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_01 V caneca-de-chopp-transparente-nao-garanto-o-hexa-mas-garanto-o-chopp-gelado-475ml",
+    "ok": true,
+    "product_id": 385719986,
+    "handle": "caneca-de-chopp-transparente-nao-garanto-o-hexa-mas-garanto-o-chopp-gelado-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_01 5 caneca-de-chopp-transparente-base-trabalhada-nao-garanto-o-hexa-mas-garanto-o-chopp-gelado-550ml",
+    "ok": true,
+    "product_id": 385719993,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-nao-garanto-o-hexa-mas-garanto-o-chopp-gelado-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_8 J caneca-de-chopp-jateada-sou-devota-de-sao-jorge-475ml",
+    "ok": true,
+    "product_id": 385720008,
+    "handle": "caneca-de-chopp-jateada-sou-devota-de-sao-jorge-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_8 V caneca-de-chopp-transparente-sou-devota-de-sao-jorge-475ml",
+    "ok": true,
+    "product_id": 385720013,
+    "handle": "caneca-de-chopp-transparente-sou-devota-de-sao-jorge-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_8 5 caneca-de-chopp-transparente-base-trabalhada-sou-devota-de-sao-jorge-550ml",
+    "ok": true,
+    "product_id": 385720029,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-sou-devota-de-sao-jorge-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
