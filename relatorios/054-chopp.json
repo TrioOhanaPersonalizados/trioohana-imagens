@@ -1,0 +1,233 @@
+[
+  {
+    "op": "create_product",
+    "ref": "p48_10 caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar",
+    "ok": true,
+    "product_id": 385702786,
+    "handle": "caneca-de-chopp-de-natal-3d-mamae-noel-que-a-paz-do-natal-abrace-seu-lar",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_01 caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal",
+    "ok": true,
+    "product_id": 385702787,
+    "handle": "caneca-de-chopp-de-natal-dourado-coelhinho-entao-e-natal",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_02 caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente",
+    "ok": true,
+    "product_id": 385702799,
+    "handle": "caneca-de-chopp-de-natal-dourado-rena-o-maior-presente-e-estar-presente",
+    "imagens": 8,
+    "variacoes": 6,
+    "variacoes_vinculadas": 6,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_03 caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos",
+    "ok": true,
+    "product_id": 385702801,
+    "handle": "caneca-de-chopp-de-natal-dourado-pinguim-o-natal-mora-nos-pequenos-encantos",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_04 caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco",
+    "ok": true,
+    "product_id": 385702809,
+    "handle": "caneca-de-chopp-de-natal-dourado-ursinho-natal-e-recomeco",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_05 caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer",
+    "ok": true,
+    "product_id": 385702812,
+    "handle": "caneca-de-chopp-de-natal-dourado-raposinha-tempo-de-celebrar-amar-e-agradecer",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_06 caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz",
+    "ok": true,
+    "product_id": 385702819,
+    "handle": "caneca-de-chopp-de-natal-dourado-guaxinim-te-desejo-um-natal-repleto-de-paz",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_07 caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal",
+    "ok": true,
+    "product_id": 385702820,
+    "handle": "caneca-de-chopp-de-natal-dourado-coala-gratidao-amor-e-um-feliz-natal",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p53_08 caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal",
+    "ok": true,
+    "product_id": 385702829,
+    "handle": "caneca-de-chopp-de-natal-dourado-coruja-acredite-na-magia-do-natal",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p22_01 caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel",
+    "ok": true,
+    "product_id": 385702835,
+    "handle": "caneca-de-chopp-de-natal-papai-noel-classico-com-flores-de-papel",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p22_02 caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve",
+    "ok": true,
+    "product_id": 385702841,
+    "handle": "caneca-de-chopp-de-natal-gatinho-de-gorro-com-rosas-e-neve",
+    "imagens": 8,
+    "variacoes": 6,
+    "variacoes_vinculadas": 6,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p22_03 caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces",
+    "ok": true,
+    "product_id": 385702850,
+    "handle": "caneca-de-chopp-de-natal-casinha-de-biscoito-e-doces",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p22_04 caneca-de-chopp-de-natal-trem-de-natal-na-neve",
+    "ok": true,
+    "product_id": 385702860,
+    "handle": "caneca-de-chopp-de-natal-trem-de-natal-na-neve",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_01 caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo",
+    "ok": true,
+    "product_id": 385702866,
+    "handle": "caneca-de-chopp-de-natal-capivara-natal-com-uva-passa-eu-passo",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_02 caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro",
+    "ok": true,
+    "product_id": 385702874,
+    "handle": "caneca-de-chopp-de-natal-capivara-no-natal-a-dieta-fica-pra-janeiro",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_03 caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa",
+    "ok": true,
+    "product_id": 385702880,
+    "handle": "caneca-de-chopp-de-natal-capivara-cade-o-arroz-sem-uva-passa",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_04 caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome",
+    "ok": true,
+    "product_id": 385702891,
+    "handle": "caneca-de-chopp-de-natal-capivara-meu-espirito-natalino-vem-com-fome",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_09 caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos",
+    "ok": true,
+    "product_id": 385702893,
+    "handle": "caneca-de-chopp-de-natal-capivara-papai-noel-eu-me-comportei-mais-ou-menos",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_11 caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim",
+    "ok": true,
+    "product_id": 385702905,
+    "handle": "caneca-de-chopp-de-natal-capivara-uva-passa-na-comida-so-se-for-longe-de-mim",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_12 caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao",
+    "ok": true,
+    "product_id": 385702909,
+    "handle": "caneca-de-chopp-de-natal-capivara-rabanada-na-mao-felicidade-no-coracao",
+    "imagens": 8,
+    "variacoes": 6,
+    "variacoes_vinculadas": 6,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "cap_08 caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua",
+    "ok": true,
+    "product_id": 385702919,
+    "handle": "caneca-de-chopp-de-natal-capivara-a-ceia-acaba-mas-a-marmita-continua",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  }
+]
