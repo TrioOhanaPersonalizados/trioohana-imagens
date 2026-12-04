@@ -1,0 +1,291 @@
+[
+  {
+    "op": "rebuild",
+    "ref": "p10_20 J caneca-de-chopp-jateada-de-natal-papai-noel-e-casinha-com-foto-475ml",
+    "ok": true,
+    "product_id": 385701659,
+    "handle": "caneca-de-chopp-jateada-de-natal-papai-noel-e-casinha-com-foto-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_20 V caneca-de-chopp-transparente-de-natal-papai-noel-e-casinha-com-foto-475ml",
+    "ok": true,
+    "product_id": 385711841,
+    "handle": "caneca-de-chopp-transparente-de-natal-papai-noel-e-casinha-com-foto-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_20 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-papai-noel-e-casinha-com-foto-550ml",
+    "ok": true,
+    "product_id": 385711840,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-papai-noel-e-casinha-com-foto-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_21 J caneca-de-chopp-jateada-de-natal-duas-fotos-com-lampiao-e-treno-475ml",
+    "ok": true,
+    "product_id": 385701662,
+    "handle": "caneca-de-chopp-jateada-de-natal-duas-fotos-com-lampiao-e-treno-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_21 V caneca-de-chopp-transparente-de-natal-duas-fotos-com-lampiao-e-treno-475ml",
+    "ok": true,
+    "product_id": 385711847,
+    "handle": "caneca-de-chopp-transparente-de-natal-duas-fotos-com-lampiao-e-treno-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_21 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-duas-fotos-com-lampiao-e-treno-550ml",
+    "ok": true,
+    "product_id": 385711851,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-duas-fotos-com-lampiao-e-treno-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_22 J caneca-de-chopp-jateada-de-natal-tres-fotos-north-pole-475ml",
+    "ok": true,
+    "product_id": 385701675,
+    "handle": "caneca-de-chopp-jateada-de-natal-tres-fotos-north-pole-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_22 V caneca-de-chopp-transparente-de-natal-tres-fotos-north-pole-475ml",
+    "ok": true,
+    "product_id": 385711858,
+    "handle": "caneca-de-chopp-transparente-de-natal-tres-fotos-north-pole-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_22 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-tres-fotos-north-pole-550ml",
+    "ok": true,
+    "product_id": 385711860,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-tres-fotos-north-pole-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_24 J caneca-de-chopp-jateada-de-natal-dourada-boas-festas-com-duas-fotos-475ml",
+    "ok": true,
+    "product_id": 385701673,
+    "handle": "caneca-de-chopp-jateada-de-natal-dourada-boas-festas-com-duas-fotos-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Amarelo"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_24 V caneca-de-chopp-transparente-de-natal-dourada-boas-festas-com-duas-fotos-475ml",
+    "ok": true,
+    "product_id": 385711869,
+    "handle": "caneca-de-chopp-transparente-de-natal-dourada-boas-festas-com-duas-fotos-475ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 1,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_24 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-dourada-boas-festas-com-duas-fotos-550ml",
+    "ok": true,
+    "product_id": 385711877,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-dourada-boas-festas-com-duas-fotos-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_26 J caneca-de-chopp-jateada-de-natal-tres-fotos-com-biscoito-e-bule-475ml",
+    "ok": true,
+    "product_id": 385711878,
+    "handle": "caneca-de-chopp-jateada-de-natal-tres-fotos-com-biscoito-e-bule-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_26 V caneca-de-chopp-transparente-de-natal-tres-fotos-com-biscoito-e-bule-475ml",
+    "ok": true,
+    "product_id": 385701679,
+    "handle": "caneca-de-chopp-transparente-de-natal-tres-fotos-com-biscoito-e-bule-475ml",
+    "valores": [
+      "Vidro Degradê Verde",
+      "Vidro Degradê Vermelho",
+      "Vidro Transparente"
+    ],
+    "imagens": 5,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_26 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-tres-fotos-com-biscoito-e-bule-550ml",
+    "ok": true,
+    "product_id": 385711896,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-tres-fotos-com-biscoito-e-bule-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_27 J caneca-de-chopp-jateada-de-natal-que-seu-lar-seja-preenchido-de-amor-com-fotos-475ml",
+    "ok": true,
+    "product_id": 385701683,
+    "handle": "caneca-de-chopp-jateada-de-natal-que-seu-lar-seja-preenchido-de-amor-com-fotos-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_27 V caneca-de-chopp-transparente-de-natal-que-seu-lar-seja-preenchido-de-amor-com-fotos-475ml",
+    "ok": true,
+    "product_id": 385711913,
+    "handle": "caneca-de-chopp-transparente-de-natal-que-seu-lar-seja-preenchido-de-amor-com-fotos-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_27 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-que-seu-lar-seja-preenchido-de-amor-com-fotos-550ml",
+    "ok": true,
+    "product_id": 385711921,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-que-seu-lar-seja-preenchido-de-amor-com-fotos-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_28 J caneca-de-chopp-jateada-de-natal-quebra-nozes-e-bule-com-duas-fotos-475ml",
+    "ok": true,
+    "product_id": 385701691,
+    "handle": "caneca-de-chopp-jateada-de-natal-quebra-nozes-e-bule-com-duas-fotos-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_28 V caneca-de-chopp-transparente-de-natal-quebra-nozes-e-bule-com-duas-fotos-475ml",
+    "ok": true,
+    "product_id": 385711941,
+    "handle": "caneca-de-chopp-transparente-de-natal-quebra-nozes-e-bule-com-duas-fotos-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_28 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-quebra-nozes-e-bule-com-duas-fotos-550ml",
+    "ok": true,
+    "product_id": 385711948,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-quebra-nozes-e-bule-com-duas-fotos-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p46_anjo J caneca-de-chopp-jateada-de-natal-anjinho-feito-com-amor-entregue-com-carinho-475ml",
+    "ok": true,
+    "product_id": 385701697,
+    "handle": "caneca-de-chopp-jateada-de-natal-anjinho-feito-com-amor-entregue-com-carinho-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Amarelo"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_anjo V caneca-de-chopp-transparente-de-natal-anjinho-feito-com-amor-entregue-com-carinho-475ml",
+    "ok": true,
+    "product_id": 385711955,
+    "handle": "caneca-de-chopp-transparente-de-natal-anjinho-feito-com-amor-entregue-com-carinho-475ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 1,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_anjo 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-anjinho-feito-com-amor-entregue-com-carinho-550ml",
+    "ok": true,
+    "product_id": 385711954,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-anjinho-feito-com-amor-entregue-com-carinho-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
