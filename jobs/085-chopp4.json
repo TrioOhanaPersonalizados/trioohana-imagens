@@ -1,0 +1,1803 @@
+{
+ "itens": [
+  {
+   "op": "create_product",
+   "ref": "pk16_09 J caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Eu Sou Brasileiro com Muito Orgulho 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Eu Sou Brasileiro com Muito Orgulho 475ml</strong> leva a frase \"Eu sou brasileiro, com muito orgulho, com muito amor\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada, jateada degradê amarelo, jateada degradê verde limão ou jateada degradê azul.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Eu Sou Brasileiro com Muito Orgulho 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada-degrade-amarelo",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Amarelo"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada-degrade-verde-limao",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada Degradê Verde Limão"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada-degrade-azul",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml/01-caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Eu Sou Brasileiro com Muito Orgulho 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml/01f-caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Eu Sou Brasileiro com Muito Orgulho 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml/01f2-caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Eu Sou Brasileiro com Muito Orgulho 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml/02-caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada-degrade-amarelo.webp",
+     "alt": "Caneca de Chopp Jateada Eu Sou Brasileiro com Muito Orgulho 475ml, jateada degradê amarelo, frente e verso",
+     "variant_value": "Jateada Degradê Amarelo"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml/03-caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada-degrade-verde-limao.webp",
+     "alt": "Caneca de Chopp Jateada Eu Sou Brasileiro com Muito Orgulho 475ml, jateada degradê verde limão, frente e verso",
+     "variant_value": "Jateada Degradê Verde Limão"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml/04-caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp Jateada Eu Sou Brasileiro com Muito Orgulho 475ml, jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml/01-caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_09 V caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Eu Sou Brasileiro com Muito Orgulho 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Eu Sou Brasileiro com Muito Orgulho 475ml</strong> leva a frase \"Eu sou brasileiro, com muito orgulho, com muito amor\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê verde, vidro degradê azul ou vidro degradê azul escuro.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Eu Sou Brasileiro com Muito Orgulho 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-degrade-verde",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-degrade-azul",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-degrade-azul-escuro",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml/01-caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Eu Sou Brasileiro com Muito Orgulho 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml/01f-caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Eu Sou Brasileiro com Muito Orgulho 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml/01f2-caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Eu Sou Brasileiro com Muito Orgulho 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml/02-caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp Transparente Eu Sou Brasileiro com Muito Orgulho 475ml, vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml/03-caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp Transparente Eu Sou Brasileiro com Muito Orgulho 475ml, vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml/04-caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp Transparente Eu Sou Brasileiro com Muito Orgulho 475ml, vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml/01-caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_09 5 caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Eu Sou Brasileiro com Muito Orgulho 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Eu Sou Brasileiro com Muito Orgulho 550ml</strong> leva a frase \"Eu sou brasileiro, com muito orgulho, com muito amor\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Eu Sou Brasileiro"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml/01-caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Eu Sou Brasileiro com Muito Orgulho 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Eu Sou Brasileiro com Muito Orgulho 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Eu Sou Brasileiro com Muito Orgulho 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml/01-caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_12 J caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml</strong> leva a frase \"Técnico eu não sou, mas escalar um chopp eu sei\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada, jateada degradê amarelo, jateada degradê verde limão ou jateada degradê azul.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Técnico Eu Não Sou mas Escalar um Chopp Eu"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada-degrade-amarelo",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Amarelo"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada-degrade-verde-limao",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada Degradê Verde Limão"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada-degrade-azul",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/01-caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/01f-caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/01f2-caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/02-caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada-degrade-amarelo.webp",
+     "alt": "Caneca de Chopp Jateada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, jateada degradê amarelo, frente e verso",
+     "variant_value": "Jateada Degradê Amarelo"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/03-caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada-degrade-verde-limao.webp",
+     "alt": "Caneca de Chopp Jateada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, jateada degradê verde limão, frente e verso",
+     "variant_value": "Jateada Degradê Verde Limão"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/04-caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp Jateada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/01-caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_12 V caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml</strong> leva a frase \"Técnico eu não sou, mas escalar um chopp eu sei\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê verde, vidro degradê azul ou vidro degradê azul escuro.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Técnico Eu Não Sou mas Escalar um Chopp"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-degrade-verde",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-degrade-azul",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-degrade-azul-escuro",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/01-caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/01f-caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/01f2-caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/02-caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp Transparente Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/03-caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp Transparente Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/04-caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp Transparente Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 475ml, vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml/01-caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_12 5 caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 550ml</strong> leva a frase \"Técnico eu não sou, mas escalar um chopp eu sei\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Técnico Eu Não Sou"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml/01-caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Técnico Eu Não Sou mas Escalar um Chopp Eu Sei 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml/01-caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_13 J caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Não Entendo de Tática Só de Litragem 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Não Entendo de Tática Só de Litragem 475ml</strong> leva a frase \"Não entendo de tática, só de litragem\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada, jateada degradê amarelo, jateada degradê verde limão ou jateada degradê azul.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Não Entendo de Tática Só de Litragem 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada-degrade-amarelo",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Amarelo"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada-degrade-verde-limao",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada Degradê Verde Limão"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada-degrade-azul",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml/01-caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Não Entendo de Tática Só de Litragem 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml/01f-caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Não Entendo de Tática Só de Litragem 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml/01f2-caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Não Entendo de Tática Só de Litragem 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml/02-caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada-degrade-amarelo.webp",
+     "alt": "Caneca de Chopp Jateada Não Entendo de Tática Só de Litragem 475ml, jateada degradê amarelo, frente e verso",
+     "variant_value": "Jateada Degradê Amarelo"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml/03-caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada-degrade-verde-limao.webp",
+     "alt": "Caneca de Chopp Jateada Não Entendo de Tática Só de Litragem 475ml, jateada degradê verde limão, frente e verso",
+     "variant_value": "Jateada Degradê Verde Limão"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml/04-caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp Jateada Não Entendo de Tática Só de Litragem 475ml, jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml/01-caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_13 V caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Não Entendo de Tática Só de Litragem 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Não Entendo de Tática Só de Litragem 475ml</strong> leva a frase \"Não entendo de tática, só de litragem\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê verde, vidro degradê azul ou vidro degradê azul escuro.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Não Entendo de Tática Só de Litragem"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-degrade-verde",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-degrade-azul",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-degrade-azul-escuro",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml/01-caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Não Entendo de Tática Só de Litragem 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml/01f-caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Não Entendo de Tática Só de Litragem 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml/01f2-caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Não Entendo de Tática Só de Litragem 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml/02-caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp Transparente Não Entendo de Tática Só de Litragem 475ml, vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml/03-caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp Transparente Não Entendo de Tática Só de Litragem 475ml, vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml/04-caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp Transparente Não Entendo de Tática Só de Litragem 475ml, vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml/01-caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_13 5 caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Não Entendo de Tática Só de Litragem 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Não Entendo de Tática Só de Litragem 550ml</strong> leva a frase \"Não entendo de tática, só de litragem\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Não Entendo de Tática"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml/01-caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Não Entendo de Tática Só de Litragem 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Não Entendo de Tática Só de Litragem 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Não Entendo de Tática Só de Litragem 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml/01-caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_15 J caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Meu Time Meu País Minha Paixão 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Meu Time Meu País Minha Paixão 475ml</strong> leva a frase \"Meu time, meu país, minha paixão\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada, jateada degradê amarelo, jateada degradê verde limão ou jateada degradê azul.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Meu Time Meu País Minha Paixão 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada-degrade-amarelo",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Amarelo"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada-degrade-verde-limao",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada Degradê Verde Limão"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada-degrade-azul",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Jateada Degradê Azul"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml/01-caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Meu Time Meu País Minha Paixão 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml/01f-caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Meu Time Meu País Minha Paixão 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml/01f2-caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Meu Time Meu País Minha Paixão 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml/02-caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada-degrade-amarelo.webp",
+     "alt": "Caneca de Chopp Jateada Meu Time Meu País Minha Paixão 475ml, jateada degradê amarelo, frente e verso",
+     "variant_value": "Jateada Degradê Amarelo"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml/03-caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada-degrade-verde-limao.webp",
+     "alt": "Caneca de Chopp Jateada Meu Time Meu País Minha Paixão 475ml, jateada degradê verde limão, frente e verso",
+     "variant_value": "Jateada Degradê Verde Limão"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml/04-caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada-degrade-azul.webp",
+     "alt": "Caneca de Chopp Jateada Meu Time Meu País Minha Paixão 475ml, jateada degradê azul, frente e verso",
+     "variant_value": "Jateada Degradê Azul"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml/01-caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_15 V caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Meu Time Meu País Minha Paixão 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Meu Time Meu País Minha Paixão 475ml</strong> leva a frase \"Meu time, meu país, minha paixão\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente, vidro degradê verde, vidro degradê azul ou vidro degradê azul escuro.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Meu Time Meu País Minha Paixão 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-degrade-verde",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-degrade-azul",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-degrade-azul-escuro",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Degradê Azul Escuro"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml/01-caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Meu Time Meu País Minha Paixão 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml/01f-caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Meu Time Meu País Minha Paixão 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml/01f2-caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Meu Time Meu País Minha Paixão 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml/02-caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp Transparente Meu Time Meu País Minha Paixão 475ml, vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml/03-caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-degrade-azul.webp",
+     "alt": "Caneca de Chopp Transparente Meu Time Meu País Minha Paixão 475ml, vidro degradê azul, frente e verso",
+     "variant_value": "Vidro Degradê Azul"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml/04-caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-degrade-azul-escuro.webp",
+     "alt": "Caneca de Chopp Transparente Meu Time Meu País Minha Paixão 475ml, vidro degradê azul escuro, frente e verso",
+     "variant_value": "Vidro Degradê Azul Escuro"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml/01-caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "pk16_15 5 caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Meu Time Meu País Minha Paixão 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Meu Time Meu País Minha Paixão 550ml</strong> leva a frase \"Meu time, meu país, minha paixão\" de um lado e, do outro, a mesma arte, para ler de qualquer lado.</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para quem torce pelo Brasil, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Jogos do Brasil com a turma</li>\n<li>Resenha de futebol no bar ou em casa</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Amigo secreto da galera do futebol</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Meu Time Meu País"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com frase de torcida com chopp. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp do brasil, presente para torcedor, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081774,
+     42081807
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml/01-caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Meu Time Meu País Minha Paixão 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Meu Time Meu País Minha Paixão 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Meu Time Meu País Minha Paixão 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml/01-caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "sjorge_1 J caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada São Jorge Rogai por Nós 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada São Jorge Rogai por Nós 475ml</strong> leva a imagem de São Jorge a cavalo de um lado e, do outro, \"São Jorge, rogai por nós!\".</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada ou jateada degradê vermelho.</p>\n<p>Um presente para quem é devoto de São Jorge, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia de São Jorge, 23 de abril</li>\n<li>Devotos e devotas de São Jorge</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Presente com fé e proteção</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada São Jorge Rogai por Nós 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com São Jorge a cavalo. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de são jorge, presente religioso, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081771
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml-jateada-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml/01-caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada São Jorge Rogai por Nós 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml/01f-caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada São Jorge Rogai por Nós 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml/01f2-caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada São Jorge Rogai por Nós 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml/02-caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp Jateada São Jorge Rogai por Nós 475ml, jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml/01-caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "sjorge_1 V caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente São Jorge Rogai por Nós 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente São Jorge Rogai por Nós 475ml</strong> leva a imagem de São Jorge a cavalo de um lado e, do outro, \"São Jorge, rogai por nós!\".</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente ou vidro degradê vermelho.</p>\n<p>Um presente para quem é devoto de São Jorge, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia de São Jorge, 23 de abril</li>\n<li>Devotos e devotas de São Jorge</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Presente com fé e proteção</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente São Jorge Rogai por Nós 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com São Jorge a cavalo. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de são jorge, presente religioso, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081771
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml/01-caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente São Jorge Rogai por Nós 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml/01f-caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente São Jorge Rogai por Nós 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml/01f2-caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente São Jorge Rogai por Nós 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml/02-caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp Transparente São Jorge Rogai por Nós 475ml, vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml/01-caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "sjorge_1 5 caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada São Jorge Rogai por Nós 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada São Jorge Rogai por Nós 550ml</strong> leva a imagem de São Jorge a cavalo de um lado e, do outro, \"São Jorge, rogai por nós!\".</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para quem é devoto de São Jorge, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia de São Jorge, 23 de abril</li>\n<li>Devotos e devotas de São Jorge</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Presente com fé e proteção</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada São Jorge Rogai por Nós"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com São Jorge a cavalo. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de são jorge, presente religioso, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081771
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml/01-caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada São Jorge Rogai por Nós 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada São Jorge Rogai por Nós 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada São Jorge Rogai por Nós 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml/01-caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml-base-trabalhada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "sjorge_2 J caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Jateada Eu Andarei Vestido e Armado São Jorge 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Jateada Eu Andarei Vestido e Armado São Jorge 475ml</strong> leva São Jorge a cavalo com \"Eu andarei vestido e armado com as armas de São Jorge\" de um lado e, do outro, \"São Jorge, meu protetor!\".</p>\n<p>A versão jateada tem o vidro fosco, que faz o papel do fundo claro e deixa as cores da arte bem visíveis. Nesta página você escolhe entre jateada ou jateada degradê vermelho.</p>\n<p>Um presente para quem é devoto de São Jorge, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia de São Jorge, 23 de abril</li>\n<li>Devotos e devotas de São Jorge</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Presente com fé e proteção</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro jateado, com acabamento fosco.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> jateada lisa ou jateada com degradê colorido na parte de baixo, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. O vidro fosco faz o papel do fundo claro da arte.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Jateada Eu Andarei Vestido e Armado São Jorge 475ml"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com oração de São Jorge. Vidro jateado 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de são jorge, presente religioso, caneca jateada, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081771
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml-jateada",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml-jateada-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml/01-caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Eu Andarei Vestido e Armado São Jorge 475ml, jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml/01f-caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Eu Andarei Vestido e Armado São Jorge 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml/01f2-caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml-jateada.webp",
+     "alt": "Caneca de Chopp Jateada Eu Andarei Vestido e Armado São Jorge 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml/02-caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp Jateada Eu Andarei Vestido e Armado São Jorge 475ml, jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml/01-caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml-jateada.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "sjorge_2 V caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Eu Andarei Vestido e Armado São Jorge 475ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Eu Andarei Vestido e Armado São Jorge 475ml</strong> leva São Jorge a cavalo com \"Eu andarei vestido e armado com as armas de São Jorge\" de um lado e, do outro, \"São Jorge, meu protetor!\".</p>\n<p>No vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco, e o chopp aparece por trás do desenho. Nesta página você escolhe entre vidro transparente ou vidro degradê vermelho.</p>\n<p>Um presente para quem é devoto de São Jorge, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia de São Jorge, 23 de abril</li>\n<li>Devotos e devotas de São Jorge</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Presente com fé e proteção</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente.</li>\n<li><strong>Capacidade:</strong> 475 ml.</li>\n<li><strong>Opções:</strong> transparente ou com a base em degradê colorido, conforme as cores desta página.</li>\n<li><strong>Medidas aproximadas:</strong> 15 cm de altura e 8 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Eu Andarei Vestido e Armado São Jorge"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com oração de São Jorge. Vidro transparente 475 ml, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de são jorge, presente religioso, caneca de vidro transparente, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081771
+    ],
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "variants": [
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml-vidro-transparente",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml/01-caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Eu Andarei Vestido e Armado São Jorge 475ml, vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml/01f-caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Eu Andarei Vestido e Armado São Jorge 475ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml/01f2-caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml-vidro-transparente.webp",
+     "alt": "Caneca de Chopp Transparente Eu Andarei Vestido e Armado São Jorge 475ml, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml/02-caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp Transparente Eu Andarei Vestido e Armado São Jorge 475ml, vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml/01-caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml-vidro-transparente.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "sjorge_2 5 caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Eu Andarei Vestido e Armado São Jorge 550ml"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp Transparente Base Trabalhada Eu Andarei Vestido e Armado São Jorge 550ml</strong> leva São Jorge a cavalo com \"Eu andarei vestido e armado com as armas de São Jorge\" de um lado e, do outro, \"São Jorge, meu protetor!\".</p>\n<p>É a caneca maior, de 550 ml, em vidro transparente com a base trabalhada. As partes brancas da arte ficam transparentes, porque a sublimação não imprime branco.</p>\n<p>Um presente para quem é devoto de São Jorge, para brindar com um chopp bem gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Dia de São Jorge, 23 de abril</li>\n<li>Devotos e devotas de São Jorge</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Presente com fé e proteção</li>\n</ul>\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro cristal transparente, com base trabalhada.</li>\n<li><strong>Capacidade:</strong> 550 ml.</li>\n<li><strong>Medidas aproximadas:</strong> 15,5 cm de altura e 8,5 cm de diâmetro.</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime branco, então as partes brancas da arte ficam transparentes.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha a opção da caneca nesta página, quando houver.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml"
+    },
+    "brand": "Trio Ohana",
+    "published": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp Transparente Base Trabalhada Eu Andarei Vestido"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp com oração de São Jorge. Vidro transparente 550 ml com base trabalhada, personalizada por sublimação."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de são jorge, presente religioso, caneca de chopp 550ml, trio ohana",
+    "categories": [
+     42081754,
+     42081747,
+     42081771
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml-unica"
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml/01-caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Eu Andarei Vestido e Armado São Jorge 550ml, frente e verso"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml/01f-caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Eu Andarei Vestido e Armado São Jorge 550ml, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml/01f2-caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml-base-trabalhada.webp",
+     "alt": "Caneca de Chopp Transparente Base Trabalhada Eu Andarei Vestido e Armado São Jorge 550ml, lado B"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml/01-caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml-base-trabalhada.webp"
+  }
+ ],
+ "paralelo": 3
+}
