@@ -1,0 +1,200 @@
+[
+  {
+    "op": "create_product",
+    "ref": "pk16_09 J caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml",
+    "ok": true,
+    "product_id": 385724679,
+    "handle": "caneca-de-chopp-jateada-eu-sou-brasileiro-com-muito-orgulho-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_09 V caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml",
+    "ok": true,
+    "product_id": 385724677,
+    "handle": "caneca-de-chopp-transparente-eu-sou-brasileiro-com-muito-orgulho-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_09 5 caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml",
+    "ok": true,
+    "product_id": 385724678,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-eu-sou-brasileiro-com-muito-orgulho-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_12 J caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml",
+    "ok": true,
+    "product_id": 385724692,
+    "handle": "caneca-de-chopp-jateada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_12 V caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml",
+    "ok": true,
+    "product_id": 385724699,
+    "handle": "caneca-de-chopp-transparente-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_12 5 caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml",
+    "ok": true,
+    "product_id": 385724702,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-tecnico-eu-nao-sou-mas-escalar-um-chopp-eu-sei-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_13 J caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml",
+    "ok": true,
+    "product_id": 385724717,
+    "handle": "caneca-de-chopp-jateada-nao-entendo-de-tatica-so-de-litragem-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_13 V caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml",
+    "ok": true,
+    "product_id": 385724719,
+    "handle": "caneca-de-chopp-transparente-nao-entendo-de-tatica-so-de-litragem-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_13 5 caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml",
+    "ok": true,
+    "product_id": 385724730,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-nao-entendo-de-tatica-so-de-litragem-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_15 J caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml",
+    "ok": true,
+    "product_id": 385724742,
+    "handle": "caneca-de-chopp-jateada-meu-time-meu-pais-minha-paixao-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_15 V caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml",
+    "ok": true,
+    "product_id": 385724753,
+    "handle": "caneca-de-chopp-transparente-meu-time-meu-pais-minha-paixao-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk16_15 5 caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml",
+    "ok": true,
+    "product_id": 385724765,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-meu-time-meu-pais-minha-paixao-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_1 J caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml",
+    "ok": true,
+    "product_id": 385724785,
+    "handle": "caneca-de-chopp-jateada-sao-jorge-rogai-por-nos-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_1 V caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml",
+    "ok": true,
+    "product_id": 385724786,
+    "handle": "caneca-de-chopp-transparente-sao-jorge-rogai-por-nos-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_1 5 caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml",
+    "ok": true,
+    "product_id": 385724798,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-sao-jorge-rogai-por-nos-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_2 J caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml",
+    "ok": true,
+    "product_id": 385724811,
+    "handle": "caneca-de-chopp-jateada-eu-andarei-vestido-e-armado-sao-jorge-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_2 V caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml",
+    "ok": true,
+    "product_id": 385724814,
+    "handle": "caneca-de-chopp-transparente-eu-andarei-vestido-e-armado-sao-jorge-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "sjorge_2 5 caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml",
+    "ok": true,
+    "product_id": 385724825,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-eu-andarei-vestido-e-armado-sao-jorge-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
