@@ -1,0 +1,301 @@
+{
+ "itens": [
+  {
+   "op": "create_product",
+   "ref": "p10_06 caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor</strong> leva para o chopp de fim de ano a arte que leva os votos de fim de ano direto para a mesa do café. De um lado, Boas Festas numa moldura dourada, com o Papai Noel acenando ao lado de uma porta enfeitada com guirlanda. Do outro, a frase Que seu lar seja preenchido de amor, paz e bons momentos, em letras brancas sobre o vermelho.</p>\n<p>Você escolhe o modelo da caneca nesta página: jateada degradê vermelho, vidro degradê vermelho, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para a família, a vizinha querida ou o amigo secreto que adora receber gente em casa, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com Papai Noel na porta, trenó e xadrez vermelho. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, boas festas, papai noel, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "32.45",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-jateada-degrade-vermelho",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Jateada Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-vidro-degrade-vermelho",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Vidro Degradê Vermelho"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-jateada",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-transparente",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-transparente-550ml",
+      "position": 5,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/01-caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor, caneca jateada degradê vermelho, frente e verso",
+     "variant_value": "Jateada Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/01f-caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/01f2-caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-jateada-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/02-caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-vidro-degrade-vermelho.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor, caneca vidro degradê vermelho, frente e verso",
+     "variant_value": "Vidro Degradê Vermelho"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/03-caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/04-caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/05-caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Que Seu Lar Seja Preenchido de Amor, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor/01-caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor-jateada-degrade-vermelho.webp"
+  },
+  {
+   "op": "create_product",
+   "ref": "p10_07 caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa",
+   "product": {
+    "name": {
+     "pt": "Caneca de Chopp de Natal Boas Festas Celebre o que Importa"
+    },
+    "description": {
+     "pt": "<p>A <strong>Caneca de Chopp de Natal Boas Festas Celebre o que Importa</strong> leva para o chopp de fim de ano a arte que lembra que o melhor do fim de ano são as pessoas. De um lado, Boas Festas com o rosto sorridente do Papai Noel numa moldura dourada e um lampião verde. Do outro, a frase Celebre o que importa: carinho, presença e boas memórias, com uma caminhonete verde levando a árvore.</p>\n<p>Você escolhe o modelo da caneca nesta página: vidro degradê verde, jateada, vidro transparente ou vidro transparente 550ml base trabalhada. Nas versões de vidro transparente, as partes brancas da arte ficam transparentes, porque a sublimação não imprime branco; na jateada, o próprio vidro fosco faz o papel do fundo claro.</p>\n<p>Um <strong>presente de Natal</strong> para amigo, colega de trabalho ou para quem você quer agradecer a parceria do ano, e para quem gosta de brindar com um chopp gelado.</p>\n<h2>Ideal para</h2>\n<ul>\n<li>Amigo secreto da família ou do trabalho</li>\n<li>Confraternização de fim de ano</li>\n<li>Quem gosta de chopp ou cerveja gelada</li>\n<li>Kit de Natal com cerveja artesanal</li>\n</ul>\n<h2>Modelos disponíveis</h2>\n<ul>\n<li><strong>Jateada (475 ml):</strong> vidro jateado, com acabamento fosco. O próprio vidro fosco faz o papel do fundo claro da arte.</li>\n<li><strong>Vidro Transparente (475 ml):</strong> vidro cristal transparente. As partes brancas da arte ficam transparentes.</li>\n<li><strong>Vidro Transparente 550ml Base Trabalhada:</strong> vidro cristal transparente com a base trabalhada, e a arte no corpo da caneca.</li>\n<li><strong>Jateada Degradê (475 ml):</strong> vidro jateado com degradê colorido na parte de baixo, na cor escolhida.</li>\n<li><strong>Vidro Degradê (475 ml):</strong> vidro transparente com a base colorida, na cor escolhida.</li>\n</ul>\n\n<h2>Detalhes do produto</h2>\n<ul>\n<li><strong>Material:</strong> vidro.</li>\n<li><strong>Capacidade:</strong> 475 ml ou 550 ml, conforme o modelo escolhido.</li>\n<li><strong>Formato:</strong> cilíndrico, com alça.</li>\n<li><strong>Medidas aproximadas da peça:</strong> 15 cm de altura e 8 cm de diâmetro (475 ml); 15,5 cm de altura e 8,5 cm de diâmetro (550 ml).</li>\n<li><strong>Personalização:</strong> sublimação. A sublimação não imprime a cor branca.</li>\n</ul>\n\n<h2>Como personalizar seu pedido</h2>\n<p>Você pode incluir nome, foto, data ou frase na arte. Se quiser uma arte totalmente criada do zero, a Trio Ohana também desenvolve a composição sem custo adicional.</p>\n<ol>\n<li>Escolha o modelo da caneca nesta página.</li>\n<li>Preencha as informações da personalização no campo disponível nesta página.</li>\n<li>Se não encontrar o campo, finalize o pedido e envie os dados pelo WhatsApp (11) 92008-1133 ou pelo e-mail pedidos.trioohana@gmail.com, informando seu nome e o número do pedido.</li>\n<li>Confira a prévia da arte e aprove a composição. A produção só começa depois da sua aprovação.</li>\n</ol>\n\n<h2>Cuidados para conservar sua caneca</h2>\n<ul>\n<li>Lave à mão com o lado macio, amarelo, da esponja.</li>\n<li>Não utilize o lado abrasivo da esponja.</li>\n<li>Não leve ao micro-ondas nem à lava-louças.</li>\n</ul>\n\n<p>As imagens são simulações da arte aplicada na caneca.</p>\n<p><strong>Escolha o modelo e conte o que você quer na sua caneca de chopp.</strong></p>\n"
+    },
+    "handle": {
+     "pt": "caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa"
+    },
+    "attributes": [
+     {
+      "pt": "Modelo da Caneca"
+     }
+    ],
+    "brand": "Trio Ohana",
+    "published": true,
+    "free_shipping": false,
+    "requires_shipping": true,
+    "seo_title": {
+     "pt": "Caneca de Chopp de Natal Boas Festas Celebre o que Importa"
+    },
+    "seo_description": {
+     "pt": "Caneca de chopp de Natal com Papai Noel, pinha, caminhonete com árvore e xadrez dourado. Jateada, transparente ou degradê, 475 ml ou 550 ml."
+    },
+    "tags": "caneca de chopp, caneca de chopp personalizada, caneca de chopp de natal, presente de natal, amigo secreto, caneca jateada, caneca de vidro, boas festas, papai noel, trio ohana",
+    "categories": [
+     42081754,
+     42081750,
+     42081794
+    ],
+    "variants": [
+     {
+      "price": "99.90",
+      "cost": "31.50",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-vidro-degrade-verde",
+      "position": 1,
+      "values": [
+       {
+        "pt": "Vidro Degradê Verde"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "21.05",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-jateada",
+      "position": 2,
+      "values": [
+       {
+        "pt": "Jateada"
+       }
+      ]
+     },
+     {
+      "price": "69.90",
+      "cost": "22.00",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-transparente",
+      "position": 3,
+      "values": [
+       {
+        "pt": "Vidro Transparente"
+       }
+      ]
+     },
+     {
+      "price": "99.90",
+      "cost": "32.99",
+      "weight": "0.100",
+      "width": "7.00",
+      "height": "7.00",
+      "depth": "7.00",
+      "stock_management": false,
+      "stock": null,
+      "sku": "caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-transparente-550ml",
+      "position": 4,
+      "values": [
+       {
+        "pt": "Vidro Transparente 550ml Base Trabalhada"
+       }
+      ]
+     }
+    ]
+   },
+   "images": [
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa/01-caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Celebre o que Importa, caneca vidro degradê verde, frente e verso",
+     "variant_value": "Vidro Degradê Verde"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa/01f-caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Celebre o que Importa, lado A"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa/01f2-caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-vidro-degrade-verde.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Celebre o que Importa, lado B"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa/02-caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-jateada.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Celebre o que Importa, caneca jateada, frente e verso",
+     "variant_value": "Jateada"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa/03-caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-transparente.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Celebre o que Importa, caneca vidro transparente, frente e verso",
+     "variant_value": "Vidro Transparente"
+    },
+    {
+     "file": "chopp/caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa/04-caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-transparente-550ml.webp",
+     "alt": "Caneca de Chopp de Natal Boas Festas Celebre o que Importa, caneca vidro transparente 550ml base trabalhada, frente e verso",
+     "variant_value": "Vidro Transparente 550ml Base Trabalhada"
+    }
+   ],
+   "principal": "chopp/caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa/01-caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa-vidro-degrade-verde.webp"
+  }
+ ],
+ "paralelo": 2
+}
