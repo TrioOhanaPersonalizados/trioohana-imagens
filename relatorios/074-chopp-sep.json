@@ -1,0 +1,292 @@
+[
+  {
+    "op": "rebuild",
+    "ref": "p46_biscoito J caneca-de-chopp-jateada-de-natal-biscoito-um-natal-doce-e-encantado-475ml",
+    "ok": true,
+    "product_id": 385701702,
+    "handle": "caneca-de-chopp-jateada-de-natal-biscoito-um-natal-doce-e-encantado-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_biscoito V caneca-de-chopp-transparente-de-natal-biscoito-um-natal-doce-e-encantado-475ml",
+    "ok": true,
+    "product_id": 385712137,
+    "handle": "caneca-de-chopp-transparente-de-natal-biscoito-um-natal-doce-e-encantado-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_biscoito 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-biscoito-um-natal-doce-e-encantado-550ml",
+    "ok": true,
+    "product_id": 385712136,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-biscoito-um-natal-doce-e-encantado-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p46_boneco J caneca-de-chopp-jateada-de-natal-boneco-de-neve-que-a-alegria-do-natal-dure-o-ano-inteiro-475ml",
+    "ok": true,
+    "product_id": 385701707,
+    "handle": "caneca-de-chopp-jateada-de-natal-boneco-de-neve-que-a-alegria-do-natal-dure-o-ano-inteiro-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_boneco V caneca-de-chopp-transparente-de-natal-boneco-de-neve-que-a-alegria-do-natal-dure-o-ano-inteiro-475ml",
+    "ok": true,
+    "product_id": 385712141,
+    "handle": "caneca-de-chopp-transparente-de-natal-boneco-de-neve-que-a-alegria-do-natal-dure-o-ano-inteiro-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_boneco 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-boneco-de-neve-que-a-alegria-do-natal-dure-o-ano-inteiro-550ml",
+    "ok": true,
+    "product_id": 385712145,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-boneco-de-neve-que-a-alegria-do-natal-dure-o-ano-inteiro-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p46_cervo J caneca-de-chopp-jateada-de-natal-reninha-natal-e-tempo-de-espalhar-amor-475ml",
+    "ok": true,
+    "product_id": 385701713,
+    "handle": "caneca-de-chopp-jateada-de-natal-reninha-natal-e-tempo-de-espalhar-amor-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_cervo V caneca-de-chopp-transparente-de-natal-reninha-natal-e-tempo-de-espalhar-amor-475ml",
+    "ok": true,
+    "product_id": 385712160,
+    "handle": "caneca-de-chopp-transparente-de-natal-reninha-natal-e-tempo-de-espalhar-amor-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_cervo 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-reninha-natal-e-tempo-de-espalhar-amor-550ml",
+    "ok": true,
+    "product_id": 385712163,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-reninha-natal-e-tempo-de-espalhar-amor-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p46_cervo2 J caneca-de-chopp-jateada-de-natal-rena-de-nariz-vermelho-que-a-magia-do-natal-te-abrace-475ml",
+    "ok": true,
+    "product_id": 385701719,
+    "handle": "caneca-de-chopp-jateada-de-natal-rena-de-nariz-vermelho-que-a-magia-do-natal-te-abrace-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_cervo2 V caneca-de-chopp-transparente-de-natal-rena-de-nariz-vermelho-que-a-magia-do-natal-te-abrace-475ml",
+    "ok": true,
+    "product_id": 385712179,
+    "handle": "caneca-de-chopp-transparente-de-natal-rena-de-nariz-vermelho-que-a-magia-do-natal-te-abrace-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_cervo2 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-rena-de-nariz-vermelho-que-a-magia-do-natal-te-abrace-550ml",
+    "ok": true,
+    "product_id": 385712183,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-rena-de-nariz-vermelho-que-a-magia-do-natal-te-abrace-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_duende J caneca-de-chopp-jateada-de-natal-duende-que-o-seu-natal-seja-rico-de-amor-475ml",
+    "ok": true,
+    "product_id": 385712186,
+    "handle": "caneca-de-chopp-jateada-de-natal-duende-que-o-seu-natal-seja-rico-de-amor-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p46_duende V caneca-de-chopp-transparente-de-natal-duende-que-o-seu-natal-seja-rico-de-amor-475ml",
+    "ok": true,
+    "product_id": 385701726,
+    "handle": "caneca-de-chopp-transparente-de-natal-duende-que-o-seu-natal-seja-rico-de-amor-475ml",
+    "valores": [
+      "Vidro Degradê Verde",
+      "Vidro Degradê Vermelho",
+      "Vidro Transparente"
+    ],
+    "imagens": 5,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_duende 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-duende-que-o-seu-natal-seja-rico-de-amor-550ml",
+    "ok": true,
+    "product_id": 385712195,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-duende-que-o-seu-natal-seja-rico-de-amor-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p46_estrela J caneca-de-chopp-jateada-de-natal-estrelinha-que-seu-natal-seja-iluminado-475ml",
+    "ok": true,
+    "product_id": 385701731,
+    "handle": "caneca-de-chopp-jateada-de-natal-estrelinha-que-seu-natal-seja-iluminado-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Amarelo",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 5,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_estrela V caneca-de-chopp-transparente-de-natal-estrelinha-que-seu-natal-seja-iluminado-475ml",
+    "ok": true,
+    "product_id": 385712202,
+    "handle": "caneca-de-chopp-transparente-de-natal-estrelinha-que-seu-natal-seja-iluminado-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_estrela 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-estrelinha-que-seu-natal-seja-iluminado-550ml",
+    "ok": true,
+    "product_id": 385712206,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-estrelinha-que-seu-natal-seja-iluminado-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p46_mamae J caneca-de-chopp-jateada-de-natal-mamae-noel-o-melhor-presente-e-o-amor-475ml",
+    "ok": true,
+    "product_id": 385702336,
+    "handle": "caneca-de-chopp-jateada-de-natal-mamae-noel-o-melhor-presente-e-o-amor-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_mamae V caneca-de-chopp-transparente-de-natal-mamae-noel-o-melhor-presente-e-o-amor-475ml",
+    "ok": true,
+    "product_id": 385712226,
+    "handle": "caneca-de-chopp-transparente-de-natal-mamae-noel-o-melhor-presente-e-o-amor-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_mamae 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-mamae-noel-o-melhor-presente-e-o-amor-550ml",
+    "ok": true,
+    "product_id": 385712225,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-mamae-noel-o-melhor-presente-e-o-amor-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p46_noel J caneca-de-chopp-jateada-de-natal-papai-noel-o-natal-fica-mais-lindo-com-voce-475ml",
+    "ok": true,
+    "product_id": 385702335,
+    "handle": "caneca-de-chopp-jateada-de-natal-papai-noel-o-natal-fica-mais-lindo-com-voce-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_noel V caneca-de-chopp-transparente-de-natal-papai-noel-o-natal-fica-mais-lindo-com-voce-475ml",
+    "ok": true,
+    "product_id": 385712229,
+    "handle": "caneca-de-chopp-transparente-de-natal-papai-noel-o-natal-fica-mais-lindo-com-voce-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p46_noel 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-papai-noel-o-natal-fica-mais-lindo-com-voce-550ml",
+    "ok": true,
+    "product_id": 385712240,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-papai-noel-o-natal-fica-mais-lindo-com-voce-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
