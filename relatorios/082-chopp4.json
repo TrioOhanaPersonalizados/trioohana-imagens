@@ -1,0 +1,200 @@
+[
+  {
+    "op": "create_product",
+    "ref": "natal2_35 J caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml",
+    "ok": true,
+    "product_id": 385721914,
+    "handle": "caneca-de-chopp-jateada-meu-momento-favorito-cerveja-e-clima-de-natal-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "natal2_35 V caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml",
+    "ok": true,
+    "product_id": 385721913,
+    "handle": "caneca-de-chopp-transparente-meu-momento-favorito-cerveja-e-clima-de-natal-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "natal2_35 5 caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml",
+    "ok": true,
+    "product_id": 385721912,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-meu-momento-favorito-cerveja-e-clima-de-natal-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "paizao_1 J caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml",
+    "ok": true,
+    "product_id": 385721926,
+    "handle": "caneca-de-chopp-jateada-caneca-exclusiva-do-paizao-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "paizao_1 V caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml",
+    "ok": true,
+    "product_id": 385721928,
+    "handle": "caneca-de-chopp-transparente-caneca-exclusiva-do-paizao-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "paizao_1 5 caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml",
+    "ok": true,
+    "product_id": 385721931,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-caneca-exclusiva-do-paizao-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_01 J caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml",
+    "ok": true,
+    "product_id": 385721939,
+    "handle": "caneca-de-chopp-jateada-super-pai-voce-e-meu-heroi-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_01 V caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml",
+    "ok": true,
+    "product_id": 385721944,
+    "handle": "caneca-de-chopp-transparente-super-pai-voce-e-meu-heroi-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_01 5 caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml",
+    "ok": true,
+    "product_id": 385721945,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-super-pai-voce-e-meu-heroi-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_02 J caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml",
+    "ok": true,
+    "product_id": 385721954,
+    "handle": "caneca-de-chopp-jateada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_02 V caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml",
+    "ok": true,
+    "product_id": 385721955,
+    "handle": "caneca-de-chopp-transparente-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_02 5 caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml",
+    "ok": true,
+    "product_id": 385721972,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-ser-pai-e-uma-honra-ser-avo-nao-tem-preco-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_09 J caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml",
+    "ok": true,
+    "product_id": 385721993,
+    "handle": "caneca-de-chopp-jateada-es-um-grande-pai-e-um-super-avo-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_09 V caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml",
+    "ok": true,
+    "product_id": 385721995,
+    "handle": "caneca-de-chopp-transparente-es-um-grande-pai-e-um-super-avo-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_09 5 caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml",
+    "ok": true,
+    "product_id": 385721996,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-es-um-grande-pai-e-um-super-avo-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_10 J caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml",
+    "ok": true,
+    "product_id": 385722002,
+    "handle": "caneca-de-chopp-jateada-pai-de-primeira-viagem-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_10 V caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml",
+    "ok": true,
+    "product_id": 385722020,
+    "handle": "caneca-de-chopp-transparente-pai-de-primeira-viagem-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "pk08_10 5 caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml",
+    "ok": true,
+    "product_id": 385722021,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-pai-de-primeira-viagem-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
