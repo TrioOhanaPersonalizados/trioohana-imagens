@@ -1,0 +1,200 @@
+[
+  {
+    "op": "create_product",
+    "ref": "chopp6_1 J caneca-de-chopp-jateada-eu-tenho-orgulho-de-ser-seu-filho-475ml",
+    "ok": true,
+    "product_id": 385721144,
+    "handle": "caneca-de-chopp-jateada-eu-tenho-orgulho-de-ser-seu-filho-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_1 V caneca-de-chopp-transparente-eu-tenho-orgulho-de-ser-seu-filho-475ml",
+    "ok": true,
+    "product_id": 385721145,
+    "handle": "caneca-de-chopp-transparente-eu-tenho-orgulho-de-ser-seu-filho-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_1 5 caneca-de-chopp-transparente-base-trabalhada-eu-tenho-orgulho-de-ser-seu-filho-550ml",
+    "ok": true,
+    "product_id": 385721146,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-eu-tenho-orgulho-de-ser-seu-filho-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_3 J caneca-de-chopp-jateada-voce-me-ensinou-que-carater-vale-mais-com-foto-475ml",
+    "ok": true,
+    "product_id": 385721158,
+    "handle": "caneca-de-chopp-jateada-voce-me-ensinou-que-carater-vale-mais-com-foto-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_3 V caneca-de-chopp-transparente-voce-me-ensinou-que-carater-vale-mais-com-foto-475ml",
+    "ok": true,
+    "product_id": 385721162,
+    "handle": "caneca-de-chopp-transparente-voce-me-ensinou-que-carater-vale-mais-com-foto-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_3 5 caneca-de-chopp-transparente-base-trabalhada-voce-me-ensinou-que-carater-vale-mais-com-foto-550ml",
+    "ok": true,
+    "product_id": 385721165,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-voce-me-ensinou-que-carater-vale-mais-com-foto-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_4 J caneca-de-chopp-jateada-pai-obrigado-por-estar-presente-475ml",
+    "ok": true,
+    "product_id": 385721169,
+    "handle": "caneca-de-chopp-jateada-pai-obrigado-por-estar-presente-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_4 V caneca-de-chopp-transparente-pai-obrigado-por-estar-presente-475ml",
+    "ok": true,
+    "product_id": 385721171,
+    "handle": "caneca-de-chopp-transparente-pai-obrigado-por-estar-presente-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_4 5 caneca-de-chopp-transparente-base-trabalhada-pai-obrigado-por-estar-presente-550ml",
+    "ok": true,
+    "product_id": 385721180,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-pai-obrigado-por-estar-presente-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_5 J caneca-de-chopp-jateada-voce-acertou-mesmo-quando-achou-que-estava-errado-com-foto-475ml",
+    "ok": true,
+    "product_id": 385721187,
+    "handle": "caneca-de-chopp-jateada-voce-acertou-mesmo-quando-achou-que-estava-errado-com-foto-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_5 V caneca-de-chopp-transparente-voce-acertou-mesmo-quando-achou-que-estava-errado-com-foto-475ml",
+    "ok": true,
+    "product_id": 385721192,
+    "handle": "caneca-de-chopp-transparente-voce-acertou-mesmo-quando-achou-que-estava-errado-com-foto-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_5 5 caneca-de-chopp-transparente-base-trabalhada-voce-acertou-mesmo-quando-achou-que-estava-errado-com-foto-550ml",
+    "ok": true,
+    "product_id": 385721206,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-voce-acertou-mesmo-quando-achou-que-estava-errado-com-foto-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_6 J caneca-de-chopp-jateada-pai-o-senhor-e-meu-mundo-meu-heroi-475ml",
+    "ok": true,
+    "product_id": 385721203,
+    "handle": "caneca-de-chopp-jateada-pai-o-senhor-e-meu-mundo-meu-heroi-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_6 V caneca-de-chopp-transparente-pai-o-senhor-e-meu-mundo-meu-heroi-475ml",
+    "ok": true,
+    "product_id": 385721213,
+    "handle": "caneca-de-chopp-transparente-pai-o-senhor-e-meu-mundo-meu-heroi-475ml",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "chopp6_6 5 caneca-de-chopp-transparente-base-trabalhada-pai-o-senhor-e-meu-mundo-meu-heroi-550ml",
+    "ok": true,
+    "product_id": 385721221,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-pai-o-senhor-e-meu-mundo-meu-heroi-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "natal2_30 J caneca-de-chopp-jateada-ho-ho-ho-hoje-e-dia-de-brindar-475ml",
+    "ok": true,
+    "product_id": 385721234,
+    "handle": "caneca-de-chopp-jateada-ho-ho-ho-hoje-e-dia-de-brindar-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "natal2_30 V caneca-de-chopp-transparente-ho-ho-ho-hoje-e-dia-de-brindar-475ml",
+    "ok": true,
+    "product_id": 385721241,
+    "handle": "caneca-de-chopp-transparente-ho-ho-ho-hoje-e-dia-de-brindar-475ml",
+    "imagens": 5,
+    "variacoes": 3,
+    "variacoes_vinculadas": 3,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "natal2_30 5 caneca-de-chopp-transparente-base-trabalhada-ho-ho-ho-hoje-e-dia-de-brindar-550ml",
+    "ok": true,
+    "product_id": 385721256,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-ho-ho-ho-hoje-e-dia-de-brindar-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
