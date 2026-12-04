@@ -1,0 +1,24 @@
+[
+  {
+    "op": "create_product",
+    "ref": "p10_06 caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor",
+    "ok": true,
+    "product_id": 385701443,
+    "handle": "caneca-de-chopp-de-natal-boas-festas-que-seu-lar-seja-preenchido-de-amor",
+    "imagens": 7,
+    "variacoes": 5,
+    "variacoes_vinculadas": 5,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_07 caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa",
+    "ok": true,
+    "product_id": 385701444,
+    "handle": "caneca-de-chopp-de-natal-boas-festas-celebre-o-que-importa",
+    "imagens": 6,
+    "variacoes": 4,
+    "variacoes_vinculadas": 4,
+    "published": true
+  }
+]
