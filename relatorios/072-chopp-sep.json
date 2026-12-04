@@ -1,0 +1,290 @@
+[
+  {
+    "op": "rebuild",
+    "ref": "p10_12 J caneca-de-chopp-jateada-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-475ml",
+    "ok": true,
+    "product_id": 385701624,
+    "handle": "caneca-de-chopp-jateada-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_12 V caneca-de-chopp-transparente-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-475ml",
+    "ok": true,
+    "product_id": 385711584,
+    "handle": "caneca-de-chopp-transparente-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_12 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-550ml",
+    "ok": true,
+    "product_id": 385711583,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-feliz-natal-tempo-de-celebrar-com-anjo-e-ursinho-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_13 J caneca-de-chopp-jateada-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-475ml",
+    "ok": true,
+    "product_id": 385701625,
+    "handle": "caneca-de-chopp-jateada-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_13 V caneca-de-chopp-transparente-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-475ml",
+    "ok": true,
+    "product_id": 385711588,
+    "handle": "caneca-de-chopp-transparente-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_13 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-550ml",
+    "ok": true,
+    "product_id": 385711592,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-gatinho-o-melhor-presente-e-ter-com-quem-celebrar-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_14 J caneca-de-chopp-jateada-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-475ml",
+    "ok": true,
+    "product_id": 385701634,
+    "handle": "caneca-de-chopp-jateada-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_14 V caneca-de-chopp-transparente-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-475ml",
+    "ok": true,
+    "product_id": 385711599,
+    "handle": "caneca-de-chopp-transparente-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_14 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-550ml",
+    "ok": true,
+    "product_id": 385711605,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-cachorrinho-o-melhor-presente-e-ter-com-quem-celebrar-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_15 J caneca-de-chopp-jateada-de-natal-voce-alegrou-o-meu-ano-475ml",
+    "ok": true,
+    "product_id": 385701635,
+    "handle": "caneca-de-chopp-jateada-de-natal-voce-alegrou-o-meu-ano-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_15 V caneca-de-chopp-transparente-de-natal-voce-alegrou-o-meu-ano-475ml",
+    "ok": true,
+    "product_id": 385711611,
+    "handle": "caneca-de-chopp-transparente-de-natal-voce-alegrou-o-meu-ano-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_15 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-voce-alegrou-o-meu-ano-550ml",
+    "ok": true,
+    "product_id": 385711616,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-voce-alegrou-o-meu-ano-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_16 J caneca-de-chopp-jateada-de-natal-um-brinde-aos-encontros-e-aos-abracos-475ml",
+    "ok": true,
+    "product_id": 385711620,
+    "handle": "caneca-de-chopp-jateada-de-natal-um-brinde-aos-encontros-e-aos-abracos-475ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 1,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_16 V caneca-de-chopp-transparente-de-natal-um-brinde-aos-encontros-e-aos-abracos-475ml",
+    "ok": true,
+    "product_id": 385701643,
+    "handle": "caneca-de-chopp-transparente-de-natal-um-brinde-aos-encontros-e-aos-abracos-475ml",
+    "valores": [
+      "Vidro Degradê Verde",
+      "Vidro Transparente"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_16 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-um-brinde-aos-encontros-e-aos-abracos-550ml",
+    "ok": true,
+    "product_id": 385711624,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-um-brinde-aos-encontros-e-aos-abracos-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_17 J caneca-de-chopp-jateada-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-475ml",
+    "ok": true,
+    "product_id": 385701644,
+    "handle": "caneca-de-chopp-jateada-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_17 V caneca-de-chopp-transparente-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-475ml",
+    "ok": true,
+    "product_id": 385711633,
+    "handle": "caneca-de-chopp-transparente-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_17 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-550ml",
+    "ok": true,
+    "product_id": 385711658,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-caminhonete-vermelha-paz-no-coracao-e-alegria-a-mesa-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_18 J caneca-de-chopp-jateada-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-475ml",
+    "ok": true,
+    "product_id": 385701648,
+    "handle": "caneca-de-chopp-jateada-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_18 V caneca-de-chopp-transparente-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-475ml",
+    "ok": true,
+    "product_id": 385711671,
+    "handle": "caneca-de-chopp-transparente-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_18 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-550ml",
+    "ok": true,
+    "product_id": 385711678,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-tempo-de-amor-e-renovacao-com-papai-noel-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  },
+  {
+    "op": "rebuild",
+    "ref": "p10_19 J caneca-de-chopp-jateada-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-475ml",
+    "ok": true,
+    "product_id": 385701651,
+    "handle": "caneca-de-chopp-jateada-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-475ml",
+    "valores": [
+      "Jateada",
+      "Jateada Degradê Vermelho"
+    ],
+    "imagens": 4,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_19 V caneca-de-chopp-transparente-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-475ml",
+    "ok": true,
+    "product_id": 385711682,
+    "handle": "caneca-de-chopp-transparente-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-475ml",
+    "imagens": 4,
+    "variacoes": 2,
+    "variacoes_vinculadas": 2,
+    "published": true
+  },
+  {
+    "op": "create_product",
+    "ref": "p10_19 5 caneca-de-chopp-transparente-base-trabalhada-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-550ml",
+    "ok": true,
+    "product_id": 385711688,
+    "handle": "caneca-de-chopp-transparente-base-trabalhada-de-natal-que-seu-natal-seja-marcado-por-bons-momentos-550ml",
+    "imagens": 3,
+    "variacoes": 1,
+    "variacoes_vinculadas": 0,
+    "published": true
+  }
+]
